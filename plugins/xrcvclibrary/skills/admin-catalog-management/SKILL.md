@@ -19,7 +19,7 @@ Use the authenticated XRCVC Library MCP tools and server-enforced role checks. M
 - For a read or pre-mutation review, use `list_admin_catalog_as_markdown` or a structured Admin catalog list with `sort_by` set to a returned field and `sort_order=asc|desc`. Apply the same query parameters to `/taxonomies` family or collection lists. Examples include catalog `title` or `createdAt` and taxonomy `title` or `usageCount`; a nested returned field may use a dotted path. Keep sort parameters and the returned `pageInfo.nextCursor` together on structured pages. Sorting changes display order only; it does not select a mutation target.
 
 - Use `create_admin_catalog_item` for a new Book, Teaching Learning Aid, or Tactile Diagram. Use `update_admin_catalog_item` only after retrieving the selected administrative catalog detail and confirming its `resource_type` and `resource_id`.
-- Use `delete_admin_catalog_item` only for Admin or Developer after showing the exact item and receiving explicit confirmation that it should be permanently deleted. Dependency checks may still reject the deletion.
+- Use `delete_admin_catalog_item` only for Admin or Developer after showing the exact item and receiving explicit confirmation that it should move to the Recycle Bin for 30 days. Dependency checks may still reject the deletion.
 - Preserve server-managed IDs and audit fields. Do not copy IDs from one resource type to another or invent fields that are absent from the tool schema.
 - Use `bulk_import_admin_catalog` only with a supported import target and validated CSV content. Explain whether the import can create new rows, update existing rows, or both before execution.
 
@@ -63,7 +63,7 @@ Both catalog tools accept the same 32 catalog fields across the three item types
 ## Mutation workflow
 
 1. Resolve the effective role, retrieve the current record or relevant taxonomy list, and identify the exact target.
-2. Validate the proposed fields against the live MCP input schema. Explain the intended change and whether it creates, overwrites, or permanently deletes data.
+2. Validate the proposed fields against the live MCP input schema. Explain the intended change and whether it creates, updates, or moves records to the Recycle Bin.
 3. Execute only after the user has clearly authorized that exact mutation. Always request fresh confirmation immediately before permanent deletion or a bulk import that can update existing records.
 4. Report the tool result precisely. When possible, retrieve the affected record afterward and distinguish successful verification from an accepted but unverified mutation.
 
@@ -77,3 +77,5 @@ Both catalog tools accept the same 32 catalog fields across the three item types
 ## Requestability and submission failures
 
 Books need linked formats and Tactile Diagrams need linked diagram types before they can be requested. Review current catalog detail when diagnosing a configuration failure. A creation timeout or account denial does not justify changing the catalog's Requestable setting, disabling verification or editing transaction records; use the transaction workflow to establish the saved outcome first. Change catalog configuration only when current returned evidence and the user's authorization identify that change.
+
+For private change history, confirm the connected identity is an Admin or Developer. Use `get_admin_item_audit_history` with one item path or one operation reference, and follow `nextCursor` for additional entries. Report the actor name and Membership ID, action time, changed fields and available previous and new values. Use the upload operation reference to review catalog or taxonomy rows changed together. Staff and Members cannot read this history. Request and order CSV imports are unavailable.

@@ -1,5 +1,7 @@
 # Plugin progress
 
+- **2026-12-04 · Private item and upload history, version 1.0.9.** Admins and Developers can review changes by item or upload reference. Published the private ChatGPT plugin update and verified its six revised workflow guides. The live MCP server advertises 125 tools, including 45 mutation tools, and requests sign-in for private item history.
+
 - **2026-12-04 · Required catalog and checkout questions, version 1.0.8.** The catalog skill identifies required, optional and conditional details by resource type, including partial edits. The shared transaction reference explains which questions to ask for a mixed cart with a missing diagram type.
   - Validated the package, both affected skills, all five release-helper tests and the 15-skill ChatGPT upload archive. Updated the existing private ChatGPT plugin and read both changed skill files back from release 1.0.8. The production MCP instructions and tool descriptions were verified independently.
 

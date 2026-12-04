@@ -105,6 +105,7 @@ EXPECTED_CHATGPT_TOOLS = {
     "list_member_tasks_as_markdown",
     "list_member_teaching_learning_aids",
     "list_reports",
+    "get_admin_item_audit_history",
     "list_taxonomy_collection",
     "list_taxonomy_family",
     "mcp_endpoint_mcp_get",
@@ -121,6 +122,7 @@ MUTATION_TOOL_NAMES = {
     "create_member_order", "create_admin_order", "update_admin_order", "delete_admin_order",
     "update_accessibility_settings", "update_report_defaults", "update_developer_settings", "update_ai_settings",
     "bulk_import_admin_catalog", "bulk_import_admin_taxonomy", "bulk_import_admin_membership_ids",
+    "bulk_delete_admin_catalog", "bulk_delete_admin_taxonomy",
     "bulk_delete_admin_requests", "bulk_delete_admin_orders", "bulk_delete_admin_cart_items",
     "delete_admin_report_data", "rebuild_admin_report_data", "classify_admin_archives",
 }

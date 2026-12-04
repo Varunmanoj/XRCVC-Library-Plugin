@@ -1471,6 +1471,42 @@
         "open_world_justification": "Changes records only in the connected XRCVC Library service.",
         "destructive_justification": "Overwrites the explicitly selected existing contact fields; omitted fields remain unchanged."
       }
+    },
+    "get_admin_item_audit_history": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Reads private item or upload history after checking the linked Admin or Developer role.",
+        "open_world_justification": "Does not publish content or change public internet state or third-party systems.",
+        "destructive_justification": "Does not delete, overwrite, revoke access, send transactions, or perform irreversible actions."
+      }
+    },
+    "bulk_delete_admin_catalog": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": false,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Moves eligible catalog records into the Recycle Bin after checking linked records.",
+        "open_world_justification": "Changes only the protected XRCVC Library service under server-enforced authorization and does not publish to unrelated external systems.",
+        "destructive_justification": "May overwrite, remove, reclassify, or otherwise replace existing persistent state; clients should treat it as destructive."
+      }
+    },
+    "bulk_delete_admin_taxonomy": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": false,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Moves unused taxonomy entries into the Recycle Bin after checking catalog usage.",
+        "open_world_justification": "Changes only the protected XRCVC Library service under server-enforced authorization and does not publish to unrelated external systems.",
+        "destructive_justification": "May overwrite, remove, reclassify, or otherwise replace existing persistent state; clients should treat it as destructive."
+      }
     }
   },
   "test_cases": [

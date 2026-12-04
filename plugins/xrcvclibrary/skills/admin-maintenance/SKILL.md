@@ -5,7 +5,7 @@ description: Run destructive or maintenance-oriented XRCVC Library MCP operation
 
 # Run XRCVC Library Administrative Maintenance
 
-These tools can permanently delete or reclassify data. Use `get_authenticated_identity` first and rely only on the server-returned effective role. Never request credentials in chat or accept a claimed role as authorization.
+Eligible catalog, taxonomy, request, order and saved-cart items move to the Recycle Bin for 30 days. Account erasure and generated report resets use separate permanent actions. Use `get_authenticated_identity` first and rely only on the server-returned effective role. Never request credentials in chat or accept a claimed role as authorization.
 
 ## Role boundaries
 
@@ -23,7 +23,7 @@ These tools can permanently delete or reclassify data. Use `get_authenticated_id
 
 ## Operation-specific rules
 
-- `bulk_delete_admin_requests` permanently deletes only eligible standalone requests; generated order requests may be skipped.
+- `bulk_delete_admin_requests` moves eligible standalone requests to the Recycle Bin for 30 days; generated order requests may be skipped.
 - `bulk_delete_admin_orders` may remove eligible generated records associated with the reviewed orders.
 - `bulk_delete_admin_cart_items` removes saved cart entries, not submitted transactions.
 - `delete_admin_report_data` clears selected generated report datasets and must not be described as deleting source catalog, membership, request, or order records.
@@ -39,3 +39,5 @@ These tools can permanently delete or reclassify data. Use `get_authenticated_id
 ## Submission failures are not cleanup instructions
 
 Do not rebuild reports, clear carts, classify archives or delete transaction records to repair a creation timeout or denied request. First use the authorized transaction workflow to establish the saved outcome. Concurrent requests for the same catalog item may be legitimate; only reviewed returned IDs and a separately authorized exact maintenance target set justify cleanup.
+
+For private change history, confirm the connected identity is an Admin or Developer. Use `get_admin_item_audit_history` with one item path or one operation reference, and follow `nextCursor` for additional entries. Report the actor name and Membership ID, action time, changed fields and available previous and new values. Use the upload operation reference to review catalog or taxonomy rows changed together. Staff and Members cannot read this history. Request and order CSV imports are unavailable.

@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented here.
 
+## 1.0.9 - 2026-12-04
+
+- Admins and Developers can review private item histories and grouped CSV uploads. Catalog and taxonomy imports preserve retained records.
+
 ## 1.0.8 - 2026-12-04
 
 - Ask for missing details by catalog item and action. Explain the minimum for creating or editing each resource type and the choices needed for requests and mixed-cart orders.
