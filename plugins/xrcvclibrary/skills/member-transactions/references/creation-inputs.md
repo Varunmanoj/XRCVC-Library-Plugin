@@ -47,6 +47,8 @@ Use the proper self/admin creation tool with the reviewed values. Let the server
 
 ## Order checkout from saved cart
 
+For a mixed cart, ask one set of questions with each affected title and its choices. For example, if a book already has a valid format, a diagram has a blank or “N/A” type, and an aid is ready, ask only for the diagram's type and any missing shared order reason. Use the same procedure for a member's own cart and an authorized order for someone else.
+
 1. Retrieve the complete current saved cart and show every item with its selected Book format(s) or Tactile Diagram type. An order submits this cart; it does not accept an invented list of items in place of the saved cart.
 2. Validate every item's saved selections against current catalog detail. Keep valid saved choices and show them; do not ask the user to choose them again. If a saved Book has no valid format or a diagram lacks a valid type, ask for that item's missing choices. Identify the affected item in every question, particularly for mixed carts.
 3. If corrections are needed, review and obtain authorization for each exact cart replacement, save through the matching cart tool, then re-read the cart before checkout. Do not edit the cart silently while preparing an order or pass missing selections into checkout hoping the server fills them.

@@ -8,7 +8,9 @@ The introduction skill describes the same ZeptoMail side effects for website, AP
 
 The Member and Admin transaction skills describe each saved cart item's stored `addedAt` date/time and added-actor attribution, unavailable legacy values, and API/MCP sorting. Member JSON and MCP cart detail always includes the stored `addedByName`, including self-added items; Admin detail includes the added actor name and Membership ID.
 
-## Catalog editing in 1.0.7
+## Catalog and order entry in 1.0.8
+
+The skills ask for missing details for each book, tactile diagram or teaching learning aid. When placing an order, they use valid saved choices, ask about incomplete items, collect one reason for the whole order and show the cart for confirmation.
 
 The [Admin Catalog Management skill](skills/admin-catalog-management/SKILL.md) lists the 32 fields available across Books, Teaching Learning Aids and Tactile Diagrams. It explains how authorized staff can edit individual items, update taxonomy values and rename either while preserving the record ID.
 

@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented here.
 
+## 1.0.8 - 2026-12-04
+
+- Ask for missing details by catalog item and action. Explain the minimum for creating or editing each resource type and the choices needed for requests and mixed-cart orders.
+
 ## 1.0.7 - 2026-12-04
 
 - Documented all 32 editable catalog fields by item type, how catalog and taxonomy renames update slugs, and how to handle a connected tool that exposes only some requested fields. Introduction and Public Catalog now direct editing requests to Admin Catalog Management.

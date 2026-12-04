@@ -1,5 +1,8 @@
 # Plugin progress
 
+- **2026-12-04 · Required catalog and checkout questions, version 1.0.8.** The catalog skill identifies required, optional and conditional details by resource type, including partial edits. The shared transaction reference explains which questions to ask for a mixed cart with a missing diagram type.
+  - Validated the package, both affected skills, all five release-helper tests and the 15-skill ChatGPT upload archive. Updated the existing private ChatGPT plugin and read both changed skill files back from release 1.0.8. The production MCP instructions and tool descriptions were verified independently.
+
 - **2026-12-04 · Individual catalog editing, version 1.0.7.** The shared Admin Catalog Management skill lists the 32 editable fields by item type and explains partial edits, taxonomy links, automatic slugs and how to handle fields missing from a connected tool. Introduction and Public Catalog route catalog editing requests to that skill.
   - Verified the field names against both deployed MCP tools and the item-type rules in the backend. Books accept 17 fields, Teaching Learning Aids accept 15 and Tactile Diagrams accept 16, including shared fields.
   - Built ChatGPT, Codex and Claude archives with matching skills. All three changed skills, package validation and five release-helper tests passed. ChatGPT's tool refresh returned an error twice and the current chat still exposed only the title. The archives are prepared locally.

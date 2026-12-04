@@ -4,9 +4,11 @@
 
 ![XRCVC Library logo](plugins/xrcvclibrary/assets/xrcvc-library-logo.png)
 
-## Catalog editing in 1.0.7
+## Catalog and order entry in 1.0.8
 
-The shared [Admin Catalog Management skill](plugins/xrcvclibrary/skills/admin-catalog-management/SKILL.md) lists the 32 fields available across Books, Teaching Learning Aids and Tactile Diagrams. For a ChatGPT personal plugin update, use the [1.0.7 upload archive](release-archives/chatgpt/xrcvc-chatgpt-personal-update-1.0.7.zip). The connected app's **Refresh tools** action loads the field definitions from the server.
+The skills ask for missing details for each book, tactile diagram or teaching learning aid. When placing an order, they use valid saved choices, ask about incomplete items, collect one reason for the whole order and show the cart for confirmation.
+
+The shared [Admin Catalog Management skill](plugins/xrcvclibrary/skills/admin-catalog-management/SKILL.md) lists the 32 fields available across Books, Teaching Learning Aids and Tactile Diagrams. For a ChatGPT personal plugin update, use the [1.0.8 upload archive](release-archives/chatgpt/xrcvc-chatgpt-personal-update-1.0.8.zip). The connected app's **Refresh tools** action loads the field definitions from the server.
 
 ## What is included
 

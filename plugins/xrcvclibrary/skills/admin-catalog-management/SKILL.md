@@ -25,6 +25,18 @@ Use the authenticated XRCVC Library MCP tools and server-enforced role checks. M
 
 ### Editable fields for individual catalog items
 
+Before saving, identify the action and item type from the user's words. “Add a new book to the catalog” creates a record. “Request this book” uses the [transaction intake](../member-transactions/references/creation-inputs.md). If “add this book” could mean the catalog or the cart, ask which the user wants.
+
+| Item type | Required to create a catalog record | Additional information when the user wants members to be able to request it |
+| --- | --- | --- |
+| Book | Book and its title | At least one available book format to link |
+| Tactile Diagram | Tactile Diagram and its title | At least one available diagram type to link |
+| Teaching Learning Aid | Teaching Learning Aid and its title | No format or diagram type |
+
+All other fields in the list below are optional for ordinary creation. Keep valid details already supplied. If a required detail is missing, ask one question naming the item and the information needed, and wait before saving. For several items, group the unanswered questions by item. Use the library's taxonomy names when presenting choices and resolve their IDs yourself. An optional detail becomes relevant when the user explicitly asks to set it. For example, “include the author” without an author name calls for that name before saving. Never invent a value.
+
+For an edit, retrieve the exact record and identify at least one requested change. Ask which record if several match, or what value to save if it is missing. For a rename, the selected record and new title are enough. If enabling requests for an existing book or diagram, use its existing links when present. Ask which format or type to link when none is present. Ask for the image description if the user wants to set its origin. Leave unrelated fields out of the edit.
+
 Both catalog tools accept the same 32 catalog fields across the three item types. Combine the rows that apply to the item. Supply `resource_type` (`book`, `tla`, or `td`) on both tools and the selected `resource_id` on edit.
 
 | Applies to | Editable fields |
