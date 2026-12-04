@@ -3,6 +3,7 @@
 - **2026-12-04 · Individual catalog editing, version 1.0.7.** The shared Admin Catalog Management skill lists the 32 editable fields by item type and explains partial edits, taxonomy links, automatic slugs and how to handle fields missing from a connected tool. Introduction and Public Catalog route catalog editing requests to that skill.
   - Verified the field names against both deployed MCP tools and the item-type rules in the backend. Books accept 17 fields, Teaching Learning Aids accept 15 and Tactile Diagrams accept 16, including shared fields.
   - Built ChatGPT, Codex and Claude archives with matching skills. All three changed skills, package validation and five release-helper tests passed. ChatGPT's tool refresh returned an error twice and the current chat still exposed only the title. The archives are prepared locally.
+  - Installed 1.0.7 in Codex and updated the existing private ChatGPT plugin. After renewing the account connection and refreshing the tools, a fresh Codex inventory listed all 32 catalog fields on both tools. This same chat still displayed title-only tool summaries, but each callable tool validated all 32 field names and accepted a correctly typed payload through to the library's item-type validation. The checks used an unsupported item type and wrote no records.
 
 - **[2026-10-06] (Request and order status questions, version 1.0.5)**:
   - Updated Admin Transactions, Member Transactions, Request History, Order History, and Introduction routing with a shared status-update reference for every skill-enabled host.
