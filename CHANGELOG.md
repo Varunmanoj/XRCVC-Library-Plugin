@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented here.
 
+## 1.0.11 - 2026-12-04
+
+- Admins and Developers can open MCP activity in ChatGPT and combine tool, Membership ID, India date and outcome filters.
+
+## 1.0.10 - 2026-12-04
+
+Admins and Developers can inspect the Recycle Bin and confirm selected entries for restoration or permanent deletion in ChatGPT. Each change links to its item history.
+
 ## 1.0.9 - 2026-12-04
 
 - Admins and Developers can review private item histories and grouped CSV uploads. Catalog and taxonomy imports preserve retained records.

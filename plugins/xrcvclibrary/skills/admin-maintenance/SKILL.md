@@ -1,6 +1,6 @@
 ---
 name: admin-maintenance
-description: Run destructive or maintenance-oriented XRCVC Library MCP operations for Admin and Developer roles. Use for reviewed bulk transaction deletion, report-data maintenance, or archive classification; do not use for ordinary record updates.
+description: Run destructive or maintenance-oriented XRCVC Library MCP operations for Admin and Developer roles. Use to view, restore or permanently delete Recycle Bin entries, or for reviewed bulk transaction deletion, report-data maintenance, or archive classification; do not use for ordinary record updates.
 ---
 
 # Run XRCVC Library Administrative Maintenance
@@ -15,11 +15,23 @@ Eligible catalog, taxonomy, request, order and saved-cart items move to the Recy
 
 ## Required review and confirmation
 
+For changes, follow these steps.
+
 1. Use the matching read tools to assemble the exact candidate IDs or report datasets. Do not guess targets, use an unbounded implicit selection, or convert a general cleanup request into a mutation.
 2. Present the target count, exact identifiers or dataset keys, eligibility limits, and expected collateral behavior. Request/order bulk deletion can affect generated or linked records; cart deletion must not be described as deleting submitted requests or orders.
-3. Ask for fresh explicit confirmation immediately before every maintenance call. The confirmation must identify the operation and the reviewed target set.
+3. Ask for fresh explicit confirmation immediately before every maintenance change. The confirmation must identify the operation and the reviewed target set.
 4. Call exactly one approved maintenance tool. Do not chain a rebuild, deletion, or archive-classification run unless each additional operation was separately authorized.
 5. Report deleted, skipped, rebuilt, backfilled, or classified counts exactly as returned. Verify through a role-authorized read when possible and label any unverified result.
+
+## Recycle Bin
+
+Admins and Developers can use `list_admin_recycle_bin` to view retained entries and their permanent deletion dates. A read needs no confirmation. Follow the returned next cursor for more. For an order or other grouped entry, pass its returned entry ID as `entry_id` to inspect the individual records. Staff and Members cannot use these tools.
+
+For a change, show the exact selected entries, titles, record counts and grouped contents. Explain that permanent deletion cannot be undone. Obtain confirmation for the named action and selection, then call `restore_admin_recycle_bin_items` or `delete_admin_recycle_bin_items` with those entry IDs and `confirm: true`. Each call accepts up to 25 entries. Report each outcome, including missing entries, expired restoration periods, ID conflicts or missing dependencies. For an unconfirmed outcome, check the bin and history before retrying. The operation reference connects the tool call and the item history for each successful change.
+
+## Removed audit history
+
+Only Developers can remove or recover audit entries. To remove entries, first show the exact event IDs, items, actions and dates returned by item history. Obtain confirmation for that selection and call `delete_developer_audit_entries`. A receipt records the actor, time and count. Developers may select the receipt for removal too. Use `list_developer_removed_audit_entries` to see restoration deadlines. Confirm the selected event IDs before calling `restore_developer_audit_entries`. Report each outcome. This recovery area is separate from the Admin Recycle Bin.
 
 ## Operation-specific rules
 

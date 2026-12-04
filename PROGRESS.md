@@ -1,5 +1,9 @@
 # Plugin progress
 
+- **2026-12-04 · MCP activity, version 1.0.11.** Published the private filtered calls report for Admins and Developers. Read back the report guide from release 1.0.11 and verified that the live MCP contract exposes 132 tools, including the protected read-only report.
+
+- **2026-12-04 · Recycle Bin, version 1.0.10.** Added privileged inspection, restore and permanent deletion for confirmed entries. The plugin reports per-entry outcomes and linked audit references. Published private release 1.0.10 and read back the Developer-only audit recovery guide. The live server exposes 131 tools including 49 mutations.
+
 - **2026-12-04 · Private item and upload history, version 1.0.9.** Admins and Developers can review changes by item or upload reference. Published the private ChatGPT plugin update and verified its six revised workflow guides. The live MCP server advertises 125 tools, including 45 mutation tools, and requests sign-in for private item history.
 
 - **2026-12-04 · Required catalog and checkout questions, version 1.0.8.** The catalog skill identifies required, optional and conditional details by resource type, including partial edits. The shared transaction reference explains which questions to ask for a mixed cart with a missing diagram type.

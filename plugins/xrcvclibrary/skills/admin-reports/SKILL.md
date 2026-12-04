@@ -55,3 +55,7 @@ Reports are server-authorized for Admin and Developer roles only. Start with `/a
 - Report totals and security snapshots do not establish whether a particular creation call succeeded. For a request/order submission question, use the selected role-authorized transaction detail and its returned number/beneficiary; concurrent submissions or later aggregate updates must not be misreported as failed writes.
 
 For private change history, confirm the connected identity is an Admin or Developer. Use `get_admin_item_audit_history` with one item path or one operation reference, and follow `nextCursor` for additional entries. Report the actor name and Membership ID, action time, changed fields and available previous and new values. Use the upload operation reference to review catalog or taxonomy rows changed together. Staff and Members cannot read this history. Request and order CSV imports are unavailable.
+
+## MCP activity
+
+Use `get_admin_mcp_activity` to open the private calls report for an Admin or Developer. Combine the exact tool name, caller's Membership ID, start date, end date and recorded outcome as requested. Both dates are inclusive in India time. For one day pass the same date twice. Present the matching calls newest first with the time, tool, caller and outcome. Use the returned report link to open the Admin Console, and pass the same filters with `nextCursor` to continue. An empty page means there are no matching calls. Staff and Members cannot open this report.
