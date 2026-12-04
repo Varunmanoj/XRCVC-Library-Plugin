@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented here.
 
+## 1.0.7 - 2026-12-04
+
+- Documented all 32 editable catalog fields by item type, how catalog and taxonomy renames update slugs, and how to handle a connected tool that exposes only some requested fields. Introduction and Public Catalog now direct editing requests to Admin Catalog Management.
+
 ## 1.0.4 - 2026-10-06
 
 - Updated all fifteen page/workflow skills for server-confirmed creation, scoped uncertain-response review, simultaneous legitimate records and role-safe saved-result verification.

@@ -4,6 +4,10 @@
 
 ![XRCVC Library logo](plugins/xrcvclibrary/assets/xrcvc-library-logo.png)
 
+## Catalog editing in 1.0.7
+
+The shared [Admin Catalog Management skill](plugins/xrcvclibrary/skills/admin-catalog-management/SKILL.md) lists the 32 fields available across Books, Teaching Learning Aids and Tactile Diagrams. For a ChatGPT personal plugin update, use the [1.0.7 upload archive](release-archives/chatgpt/xrcvc-chatgpt-personal-update-1.0.7.zip). The connected app's **Refresh tools** action loads the field definitions from the server.
+
 ## What is included
 
 - OpenAI/Codex plugin metadata and a repository-local marketplace.

@@ -16,6 +16,8 @@ Give a clear, welcoming orientation to XRCVC Library, the accessible library ser
 
 ## Orientation response
 
+For catalog editing, direct Staff, Admin, and Developer users to [Admin Catalog Management](../admin-catalog-management/SKILL.md). It lists all 32 editable fields by item type and covers creating and renaming taxonomy values.
+
 1. Briefly introduce the accessible collection: Books, Teaching Learning Aids, and Tactile Diagrams, with catalog/taxonomy discovery.
 2. Describe the member workflow at a high level: explore resources, add or remove items in the self-scoped cart, create personal requests or submit the saved cart as an order, then follow orders, tasks, activity, and personal archives.
 3. Describe authorized operations separately: every authenticated user can view their own member profile and the read-only Membership ID reservation/shared-profile directory. Member directory results omit internal sign-in, security, linked-login, and Admin Console fields. Staff/Admin/Developer can additionally review the user-account directory and perform supported operational mutations for all-member carts, requests, and orders. Staff cannot delete. Admin/Developer can administer users, Membership IDs, catalog deletion, destructive maintenance, and report defaults; Developer-only settings and maintenance retain their boundary.
