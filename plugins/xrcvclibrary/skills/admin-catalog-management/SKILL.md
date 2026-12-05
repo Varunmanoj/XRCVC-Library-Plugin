@@ -77,5 +77,3 @@ Both catalog tools accept the same 32 catalog fields across the three item types
 ## Requestability and submission failures
 
 Books need linked formats and Tactile Diagrams need linked diagram types before they can be requested. Review current catalog detail when diagnosing a configuration failure. A creation timeout or account denial does not justify changing the catalog's Requestable setting, disabling verification or editing transaction records; use the transaction workflow to establish the saved outcome first. Change catalog configuration only when current returned evidence and the user's authorization identify that change.
-
-For private change history, confirm the connected identity is an Admin or Developer. Use `get_admin_item_audit_history` with one item path or one operation reference, and follow `nextCursor` for additional entries. Report the actor name and Membership ID, action time, changed fields and available previous and new values. Use the upload operation reference to review catalog or taxonomy rows changed together. Staff and Members cannot read this history. Request and order CSV imports are unavailable.

@@ -27,11 +27,7 @@ For changes, follow these steps.
 
 Admins and Developers can use `list_admin_recycle_bin` to view retained entries and their permanent deletion dates. A read needs no confirmation. Follow the returned next cursor for more. For an order or other grouped entry, pass its returned entry ID as `entry_id` to inspect the individual records. Staff and Members cannot use these tools.
 
-For a change, show the exact selected entries, titles, record counts and grouped contents. Explain that permanent deletion cannot be undone. Obtain confirmation for the named action and selection, then call `restore_admin_recycle_bin_items` or `delete_admin_recycle_bin_items` with those entry IDs and `confirm: true`. Each call accepts up to 25 entries. Report each outcome, including missing entries, expired restoration periods, ID conflicts or missing dependencies. For an unconfirmed outcome, check the bin and history before retrying. The operation reference connects the tool call and the item history for each successful change.
-
-## Removed audit history
-
-Only Developers can remove or recover audit entries. To remove entries, first show the exact event IDs, items, actions and dates returned by item history. Obtain confirmation for that selection and call `delete_developer_audit_entries`. A receipt records the actor, time and count. Developers may select the receipt for removal too. Use `list_developer_removed_audit_entries` to see restoration deadlines. Confirm the selected event IDs before calling `restore_developer_audit_entries`. Report each outcome. This recovery area is separate from the Admin Recycle Bin.
+For a change, show the exact selected entries, titles, record counts and grouped contents. Explain that permanent deletion cannot be undone. Obtain confirmation for the named action and selection, then call `restore_admin_recycle_bin_items` or `delete_admin_recycle_bin_items` with those entry IDs and `confirm: true`. Each call accepts up to 25 entries. Report each outcome, including missing entries, expired restoration periods, ID conflicts or missing dependencies. For an unconfirmed outcome, check the Recycle Bin before retrying.
 
 ## Operation-specific rules
 
@@ -51,5 +47,3 @@ Only Developers can remove or recover audit entries. To remove entries, first sh
 ## Submission failures are not cleanup instructions
 
 Do not rebuild reports, clear carts, classify archives or delete transaction records to repair a creation timeout or denied request. First use the authorized transaction workflow to establish the saved outcome. Concurrent requests for the same catalog item may be legitimate; only reviewed returned IDs and a separately authorized exact maintenance target set justify cleanup.
-
-For private change history, confirm the connected identity is an Admin or Developer. Use `get_admin_item_audit_history` with one item path or one operation reference, and follow `nextCursor` for additional entries. Report the actor name and Membership ID, action time, changed fields and available previous and new values. Use the upload operation reference to review catalog or taxonomy rows changed together. Staff and Members cannot read this history. Request and order CSV imports are unavailable.

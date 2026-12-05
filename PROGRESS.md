@@ -1,5 +1,10 @@
 # Plugin progress
 
+## 1.0.12 — 2026-12-04
+
+Removed activity reporting and field-change history tools. Creator and editor information, transaction status timelines and Recycle Bin actions remain available.
+
+
 - **2026-12-04 · MCP activity, version 1.0.11.** Published the private filtered calls report for Admins and Developers. Read back the report guide from release 1.0.11 and verified that the live MCP contract exposes 132 tools, including the protected read-only report.
 
 - **2026-12-04 · Recycle Bin, version 1.0.10.** Added privileged inspection, restore and permanent deletion for confirmed entries. The plugin reports per-entry outcomes and linked audit references. Published private release 1.0.10 and read back the Developer-only audit recovery guide. The live server exposes 131 tools including 49 mutations.

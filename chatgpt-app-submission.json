@@ -1472,18 +1472,6 @@
         "destructive_justification": "Overwrites the explicitly selected existing contact fields; omitted fields remain unchanged."
       }
     },
-    "get_admin_item_audit_history": {
-      "annotations": {
-        "readOnlyHint": true,
-        "openWorldHint": false,
-        "destructiveHint": false
-      },
-      "justifications": {
-        "read_only_justification": "Reads private item or upload history after checking the linked Admin or Developer role.",
-        "open_world_justification": "Does not publish content or change public internet state or third-party systems.",
-        "destructive_justification": "Does not delete, overwrite, revoke access, send transactions, or perform irreversible actions."
-      }
-    },
     "bulk_delete_admin_catalog": {
       "annotations": {
         "readOnlyHint": false,
@@ -1542,54 +1530,6 @@
         "read_only_justification": "Permanently removes only confirmed Recycle Bin entries and their grouped records.",
         "open_world_justification": "Changes only the protected XRCVC Library service under server-enforced authorization and does not publish to unrelated external systems.",
         "destructive_justification": "May overwrite, remove, reclassify, or otherwise replace existing persistent state; clients should treat it as destructive."
-      }
-    },
-    "list_developer_removed_audit_entries": {
-      "annotations": {
-        "readOnlyHint": true,
-        "openWorldHint": false,
-        "destructiveHint": false
-      },
-      "justifications": {
-        "read_only_justification": "Only Developers can review removed audit events and their restoration deadlines.",
-        "open_world_justification": "Does not publish content or change public internet state or third-party systems.",
-        "destructive_justification": "Does not delete, overwrite, revoke access, send transactions, or perform irreversible actions."
-      }
-    },
-    "delete_developer_audit_entries": {
-      "annotations": {
-        "readOnlyHint": false,
-        "openWorldHint": false,
-        "destructiveHint": true
-      },
-      "justifications": {
-        "read_only_justification": "Moves individually confirmed events or receipts into Developer-only recovery for 30 days.",
-        "open_world_justification": "Changes only the protected XRCVC Library service under server-enforced authorization and does not publish to unrelated external systems.",
-        "destructive_justification": "May overwrite, remove, reclassify, or otherwise replace existing persistent state; clients should treat it as destructive."
-      }
-    },
-    "restore_developer_audit_entries": {
-      "annotations": {
-        "readOnlyHint": false,
-        "openWorldHint": false,
-        "destructiveHint": true
-      },
-      "justifications": {
-        "read_only_justification": "Returns confirmed history events to the active audit trail with their original identity and timestamps.",
-        "open_world_justification": "Changes only the protected XRCVC Library service under server-enforced authorization and does not publish to unrelated external systems.",
-        "destructive_justification": "May overwrite, remove, reclassify, or otherwise replace existing persistent state; clients should treat it as destructive."
-      }
-    },
-    "get_admin_mcp_activity": {
-      "annotations": {
-        "readOnlyHint": true,
-        "openWorldHint": false,
-        "destructiveHint": false
-      },
-      "justifications": {
-        "read_only_justification": "Reads filtered library tool calls after checking the linked Admin or Developer role.",
-        "open_world_justification": "Does not publish content or change public internet state or third-party systems.",
-        "destructive_justification": "Does not delete, overwrite, revoke access, send transactions, or perform irreversible actions."
       }
     }
   },

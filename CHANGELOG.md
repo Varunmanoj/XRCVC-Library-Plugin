@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.12 — 2026-12-04
+
+Removed activity reporting and field-change history tools. Creator and editor information, transaction status timelines and Recycle Bin actions remain available.
+
+
 All notable changes to this project will be documented here.
 
 ## 1.0.11 - 2026-12-04

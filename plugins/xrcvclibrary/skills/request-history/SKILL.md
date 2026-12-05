@@ -55,5 +55,3 @@ History review is read-only. For an explicit update, hand off to Admin Transacti
 ## New creation or replacement intent
 
 If the user moves from history review to a new request/order or a cart-selection replacement, hand off to the appropriate transaction skill and its [required creation questions](../member-transactions/references/creation-inputs.md). Resolve missing choices and reasons before saving. Do not reuse old record options/reasons without the user's intent, or interpret “replace” as permission to delete and recreate a submitted transaction.
-
-For private field-by-field request changes, use `get_admin_item_audit_history` only after confirming Admin or Developer access. Use the selected record path or an operation reference. Report the recorded previous and new values, the actor, and the time. The ordinary transaction status history retains its existing role and member scopes.
