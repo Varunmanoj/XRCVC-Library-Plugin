@@ -15,15 +15,30 @@ The shared [Admin Catalog Management skill](plugins/xrcvclibrary/skills/admin-ca
 - OpenAI/Codex plugin metadata and a repository-local marketplace.
 - Agent Plugins 1.0 portable manifests.
 - Claude plugin and marketplace metadata for Claude.ai, Claude Desktop, Cowork, and Claude Code.
+- Gemini CLI extension metadata that loads the same fifteen skills and the existing OAuth connector.
 - One OAuth 2.1 Streamable HTTP MCP connection.
 - Fifteen focused skills: `public-catalog`, `member-transactions`, `admin-transactions`, `member-archives`, `admin-archives`, `admin-member-directory`, `admin-catalog-management`, `xrcvc-settings-management`, `admin-maintenance`, `request-history`, `order-history`, `admin-reports`, `xrcvc-tasks-activity`, `xrcvc-library-introduction`, and `xrcvc-library-documentation`. Together they keep public research separate from role-authorized self-service, administrative CRUD, destructive maintenance, reporting, and lifecycle workflows.
 - Explicit XRCVC icon and brand-color metadata for each OpenAI/Codex skill.
 
-The plugin exposes the complete FastMCP 0.2.2 contract: 127 tools, including 47 mutations. Every authenticated role may read the Membership ID reservation/shared-profile directory; Member responses omit internal sign-in, security, linked-login, and Admin Console fields. Members may add or remove items in their own cart and create requests or orders only for themselves, but cannot mutate Membership ID records. Staff, Admin, and Developer may create and update operational records and act on behalf of members; Staff cannot delete. Admin and Developer may administer users, Membership IDs, catalog deletion, report defaults, and destructive operations, while Developer-only settings and maintenance retain their server-enforced boundary.
+The plugin exposes the complete FastMCP 0.2.3 contract: 130 tools, including 47 mutations. Every authenticated role may read the Membership ID reservation/shared-profile directory; Member responses omit internal sign-in, security, linked-login, and Admin Console fields. Members may add or remove items in their own cart and create requests or orders only for themselves, but cannot mutate Membership ID records. Staff, Admin, and Developer may create and update operational records and act on behalf of members; Staff cannot delete. Admin and Developer may administer users, Membership IDs, catalog deletion, report defaults, and destructive operations, while Developer-only settings and maintenance retain their server-enforced boundary.
 
 The introduction skill also explains the channel-independent ZeptoMail contract. API and MCP mutations retain the website workflows for standalone request creation, combined order submission, request/order status transitions, and documented account events; cart-only changes and Membership ID reservation/profile-only edits remain intentionally email-silent. It distinguishes an authoritative write from asynchronous provider acceptance and preserves the Developer Mode recipient override.
 
 Membership ID is the single protected API identity. OAuth resolves back to that Membership ID for every protected call, and multiple linked verified accounts use the highest role in `developer` > `admin` > `staff` > `member` order. The plugin never asks for the bearer credential in conversation.
+
+## Archive and Recycle Bin access in 1.0.13
+
+| What to ask for | Who can use it |
+| --- | --- |
+| My archived requests and orders, or my archive totals | Any signed-in role, for its own Membership ID |
+| The Admin Archive or totals, library-wide or for one requested-for Membership ID | Staff, Admin, and Developer |
+| Recycle Bin entries, grouped details, and separate totals for entries and retained records | Admin and Developer |
+
+The connector enforces the same limits in ChatGPT, Claude, and Gemini CLI. The Recycle Bin is separate from the Archive. Existing restore and permanent-deletion tools still require confirmation of the selected entries.
+
+- **ChatGPT** — use the existing private plugin or upload the [1.0.13 personal plugin ZIP](release-archives/chatgpt/xrcvc-chatgpt-personal-update-1.0.13.zip). If the connected app still shows the old tool list, use **Refresh tools** and start a new chat.
+- **Claude** — use the existing XRCVC connector for live tools. Install the [1.0.13 Claude plugin ZIP](release-archives/claude/xrcvc-library-claude-1.0.13.zip) for the updated skills where local plugin upload is supported.
+- **Gemini CLI** — unpack the [1.0.13 Gemini extension ZIP](release-archives/gemini/xrcvc-library-gemini-1.0.13.zip) and run `gemini extensions install ./xrcvclibrary` from the containing folder. In Gemini CLI, run `/mcp auth xrcvc-library` if sign-in is needed. Use the XRCVC page for authorization. This is a Gemini CLI extension, not an add-on for the consumer Gemini web chat.
 
 ## Authentication
 

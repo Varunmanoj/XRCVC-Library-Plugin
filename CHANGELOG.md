@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.13 — 2026-12-08
+
+Added personal and administrative Archive totals and separate Recycle Bin entry and record totals. Updated the shared archive, maintenance, and introduction skills and added Gemini CLI packaging alongside ChatGPT/Codex and Claude.
+
 ## 1.0.12 — 2026-12-04
 
 Removed activity reporting and field-change history tools. Creator and editor information, transaction status timelines and Recycle Bin actions remain available.

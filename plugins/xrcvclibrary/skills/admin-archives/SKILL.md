@@ -16,6 +16,9 @@ Use the dedicated authenticated XRCVC Library administrative archive tools and s
 
 ## Archive selection contract
 
+- Use `get_admin_archive_totals` for separate archived request and order counts. Omit `membership_id` for library-wide totals or supply the requested-for Membership ID to count one person's archive. For “my archive,” use Member Archives even when the signed-in person is Staff, Admin, or Developer.
+- For counts filtered by status or resource type, use the matching list's `pageInfo.totalItems` or the complete Markdown count. Do not count only the current page. The Recycle Bin is separate and only Admins and Developers can see it.
+
 - Dedicated archive tools select only documents whose stored `isArchived` boolean is `true`. Never pass or search for `status=archived`; request/order status remains an independent lifecycle field.
 - A real status may additionally narrow archived records. Archived request tools also accept a real resource-type filter.
 - For a requested order, pass `sort_by` set to a returned request/order field and `sort_order=asc|desc` to the dedicated archive Markdown or structured list tool. Preserve any requested-for Membership ID filter and reuse the sort with `pageInfo.nextCursor` on structured pages; sorting does not change the `isArchived=true` selection.

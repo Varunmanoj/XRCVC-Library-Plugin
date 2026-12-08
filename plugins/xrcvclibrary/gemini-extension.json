@@ -1,0 +1,10 @@
+{
+  "name": "xrcvclibrary",
+  "version": "1.0.13",
+  "description": "XRCVC Library tools and skills for catalog, transactions, archives, and administration.",
+  "mcpServers": {
+    "xrcvc-library": {
+      "httpUrl": "https://mcp.library.xrcvc.org/mcp/authorize"
+    }
+  }
+}

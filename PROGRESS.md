@@ -1,3 +1,7 @@
+- **[2026-12-08] (Archives and Recycle Bin, 1.0.13)**
+  - Updated the shared archive, maintenance and introduction skills with dedicated totals and existing role restrictions. Prepared the ChatGPT, Claude and Gemini CLI archives and validated the common files and versions.
+  - Saved and verified the existing private ChatGPT plugin at 1.0.13. Refreshed the connected app and confirmed all three new totals tools and the existing Archive and Recycle Bin reads in ChatGPT. The live 130-tool inventory matches the plugin declaration. Claude and Gemini CLI archives are ready for installation, with host reload unverified.
+
 # Plugin progress
 
 ## 1.0.12 — 2026-12-04

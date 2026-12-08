@@ -25,7 +25,7 @@ For changes, follow these steps.
 
 ## Recycle Bin
 
-Admins and Developers can use `list_admin_recycle_bin` to view retained entries and their permanent deletion dates. A read needs no confirmation. Follow the returned next cursor for more. For an order or other grouped entry, pass its returned entry ID as `entry_id` to inspect the individual records. Staff and Members cannot use these tools.
+Admins and Developers can use `get_admin_recycle_bin_totals` for the whole bin or `list_admin_recycle_bin` to see the entries, who moved them, counts, and their scheduled permanent deletion dates. Reads do not need confirmation. Report `totalEntries` and `totalRecords` separately because one entry can contain several records. A list shows whole-bin totals even when only one page is returned. Follow `nextCursor` for more. For an order or other grouped entry, pass its returned entry ID as `entry_id` to inspect the individual records. Staff and Members cannot use these tools or see bin totals. Do not substitute an Archive or catalog search for a denied or unavailable Recycle Bin lookup.
 
 For a change, show the exact selected entries, titles, record counts and grouped contents. Explain that permanent deletion cannot be undone. Obtain confirmation for the named action and selection, then call `restore_admin_recycle_bin_items` or `delete_admin_recycle_bin_items` with those entry IDs and `confirm: true`. Each call accepts up to 25 entries. Report each outcome, including missing entries, expired restoration periods, ID conflicts or missing dependencies. For an unconfirmed outcome, check the Recycle Bin before retrying.
 

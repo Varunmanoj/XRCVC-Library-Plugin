@@ -1,6 +1,6 @@
 ---
 name: member-archives
-description: Review the signed-in person's archived XRCVC Library requests and orders. Use for personal archive questions that must select stored isArchived=true records; do not use for current transactions or another member's records.
+description: List and count the signed-in person's archived XRCVC Library requests and orders. Use for personal archive questions that must select stored isArchived=true records; do not use for current transactions or another member's records.
 ---
 
 # Review My Archived Requests and Orders
@@ -8,6 +8,9 @@ description: Review the signed-in person's archived XRCVC Library requests and o
 Use the dedicated authenticated XRCVC Library archive tools. The server derives the Membership ID from the connection and enforces self-scope; never ask for a Membership ID, bearer value, OAuth code, or token in chat.
 
 ## Archive selection contract
+
+- Use `get_member_archive_totals` for separate counts of your own archived requests and orders without retrieving records. This applies to every role when the user says “my archive.”
+- For counts with filters, use the matching list's `pageInfo.totalItems`, not its page size. Complete Markdown includes the count for the same filters. Never count Recycle Bin items in an archive.
 
 - Use `list_member_archived_requests_as_markdown` and `list_member_archived_orders_as_markdown` for complete archive lists. Use `list_member_archived_requests` or `list_member_archived_orders` when structured paginated JSON is useful.
 - These tools select only documents whose stored `isArchived` boolean is `true`. Never pass or search for `status=archived`, because requests and orders retain their real lifecycle status independently from archive state.

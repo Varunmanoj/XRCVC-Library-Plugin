@@ -105,7 +105,10 @@ EXPECTED_CHATGPT_TOOLS = {
     "list_member_tasks_as_markdown",
     "list_member_teaching_learning_aids",
     "list_reports",
-    "list_admin_recycle_bin", 
+    "list_admin_recycle_bin",
+    "get_admin_recycle_bin_totals",
+    "get_member_archive_totals",
+    "get_admin_archive_totals",
     "list_taxonomy_collection",
     "list_taxonomy_family",
     "mcp_endpoint_mcp_get",
@@ -244,6 +247,11 @@ def validate() -> None:
         release_version,
     ), "portable plugin version must be a semantic release version without build metadata"
     assert claude.get("version") == release_version, "Claude plugin base version must match the portable plugin"
+    gemini = load_json(PLUGIN_ROOT / "gemini-extension.json")
+    assert gemini["name"] == PLUGIN_ROOT.name
+    assert gemini["version"] == release_version
+    assert gemini["mcpServers"] == {"xrcvc-library": {"httpUrl": "https://mcp.library.xrcvc.org/mcp/authorize"}}
+
     assert re.fullmatch(
         rf"{re.escape(release_version)}\+codex\.[0-9]{{14}}",
         str(codex.get("version", "")),
@@ -440,6 +448,10 @@ def validate() -> None:
     assert "fresh explicit confirmation" in admin_maintenance
     member_archives = (PLUGIN_ROOT / "skills" / "member-archives" / "SKILL.md").read_text(encoding="utf-8")
     admin_archives = (PLUGIN_ROOT / "skills" / "admin-archives" / "SKILL.md").read_text(encoding="utf-8")
+    assert "get_member_archive_totals" in member_archives and "pageInfo.totalItems" in member_archives
+    assert "get_admin_archive_totals" in admin_archives and "pageInfo.totalItems" in admin_archives
+    assert all(name in admin_maintenance for name in ("get_admin_recycle_bin_totals", "totalEntries", "totalRecords"))
+
     introduction = (PLUGIN_ROOT / "skills" / "xrcvc-library-introduction" / "SKILL.md").read_text(encoding="utf-8")
     for tool_name in (
         "list_member_archived_requests_as_markdown", "list_member_archived_orders_as_markdown",
