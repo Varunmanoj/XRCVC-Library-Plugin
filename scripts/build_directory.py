@@ -7,6 +7,7 @@ import re
 from pathlib import Path
 from zipfile import ZipFile, ZIP_DEFLATED, ZipInfo
 
+import permission_matrix
 import validate_live_contract
 import validate_package as package
 
@@ -105,6 +106,11 @@ def build(guide, response):
         raise ValueError('Muse needs a 512 pixel square icon')
     out = RELEASE/'directory'
     public = {'plugin.json':encode(manifest),'mcp.json':encode(mcp),**skills,**assets}
+    reports = permission_matrix.matrix(guide, version)
+    folder = ROOT / 'verification'
+    folder.mkdir(exist_ok=True)
+    for ext, contents in reports.items():
+        (folder / f'tool-permissions-{version}.{ext}').write_bytes(contents)
     sums = archive(out/f'xrcvc-library-chatgpt-directory-{version}.zip',public)
     muse = dict(name=interface['displayName'],version=version,**listing,**links,
                 contact=manifest['author']['email'],connection='Existing MCP',endpoint=ENDPOINT,
@@ -114,13 +120,15 @@ def build(guide, response):
     inventory = ['# XRCVC Library tools','','| Tool | Action | Access |','|---|---|---|']
     for tool in sorted(guide['tools'],key=lambda t:t['name']):
         inventory.append('| {name} | {classification} | {access} |'.format(**tool))
-    kit = {'listing.json':encode(muse),'tools.json':encode(guide),'review-cases.json':encode(review),
+    kit = {'permissions.csv':reports['csv'],'listing.json':encode(muse),'tools.json':encode(guide),'review-cases.json':encode(review),
            'icon.png':icon,'TOOLS.md':('\n'.join(inventory)+'\n').encode(),
            'REVIEW.md':(ROOT/'directory/REVIEW.md').read_bytes(),'README.md':(ROOT/'directory/README.md').read_bytes()}
     sums += archive(out/f'xrcvc-library-meta-muse-{version}.zip',kit)
     (out/f'SHA256SUMS-{version}.txt').write_text(sums)
     claude = {n:(SOURCE/n).read_bytes() for n in ('.claude-plugin/plugin.json','.mcp.json')}
     archive(RELEASE/'claude'/f'xrcvc-library-claude-{version}.zip',{**claude,**skills,**assets},False)
+    codex = {n:(SOURCE/n).read_bytes() for n in ('.codex-plugin/plugin.json','.mcp.json','.app.json','plugin.json','mcp.json','README.md')}
+    archive(RELEASE/'codex'/f'xrcvclibrary-codex-portable-{version}.zip',{**codex,**skills,**assets},False)
     gemini = {'gemini-extension.json':(SOURCE/'gemini-extension.json').read_bytes(),**skills}
     archive(RELEASE/'gemini'/f'xrcvc-library-gemini-{version}.zip',{'xrcvclibrary/'+k:v for k,v in gemini.items()})
 

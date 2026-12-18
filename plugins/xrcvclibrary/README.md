@@ -1,6 +1,6 @@
 # XRCVC Library Plugin
 
-This distributable package provides **XRCVC Library**, the accessible library service of Xavier's Resource Centre for the Visually Challenged at St. Xavier's College, Mumbai. It connects ChatGPT, Codex, Claude and Gemini CLI to FastMCP 0.2.4 and includes fifteen focused skills for public research, member and Admin transactions, archives and histories, catalog/taxonomy management, user and Membership ID administration, settings, maintenance, reports, tasks/activity, orientation, and documentation.
+This distributable package provides **XRCVC Library**, the accessible library service of Xavier's Resource Centre for the Visually Challenged at St. Xavier's College, Mumbai. It connects ChatGPT, Codex, Claude and Gemini CLI to FastMCP 0.2.5 and includes fifteen focused skills for public research, member and Admin transactions, archives and histories, catalog/taxonomy management, user and Membership ID administration, settings, maintenance, reports, tasks/activity, orientation, and documentation.
 
 The package covers all 130 current FastMCP tools. Membership ID remains the single protected identity, OAuth resolves to that Membership ID, and multiple active verified linked accounts use the highest role. Only Staff, Admins and Developers can read the Membership ID directory and the full administrative catalog. Members can review their own profile. Members may mutate only their own cart and create requests or orders for themselves, and cannot mutate Membership ID records. Staff, Admin, and Developer may create/update operational records and act on behalf of members; Staff cannot delete. Admin and Developer may administer users, Membership IDs, destructive operations, and report defaults; Developer-only settings and maintenance remain restricted. Skills review current state, exact targets, and required fields before writes and require explicit confirmation for destructive or high-impact operations. The relevant read skills cover ascending/descending sorting, including names, and the Admin report skill covers Catalog Taxonomy Breakdown.
 
@@ -9,6 +9,11 @@ The introduction skill describes the same ZeptoMail side effects for website, AP
 The Member and Admin transaction skills describe each saved cart item's stored `addedAt` date/time and added-actor attribution, unavailable legacy values, and API/MCP sorting. Member JSON and MCP cart detail always includes the stored `addedByName`, including self-added items; Admin detail includes the added actor name and Membership ID.
 
 ## Connection permissions
+
+XRCVC checks your role and access choice on each protected action. Your assistant decides when to ask for approval. ChatGPT’s **Allow read-only tools** can still ask about changes. XRCVC **Read Only** blocks them. Choose **Read and Write** only when needed. A skill can guide both a lookup and a change. Opening a skill grants no additional access.
+
+The [shared permission guide](https://mcp.library.xrcvc.org/connectors) covers ChatGPT, Claude, Codex, Gemini CLI, Meta Muse and matching website actions. It lists 83 reads, three routine personal edits and 44 sensitive writes. The library asks assistants to review the exact target, changes and notification effects before a sensitive write. Even a routine edit may replace a saved choice. Host risk ratings can differ.
+
 
 Choose Read only for lookups or allow changes within your role. Disconnect and reconnect to switch. The [connector guide](https://mcp.library.xrcvc.org/connectors) documents individual tools for all hosts, including Meta Muse.
 

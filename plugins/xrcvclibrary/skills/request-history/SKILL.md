@@ -5,6 +5,10 @@ description: Explain the complete lifecycle of one XRCVC Library request. Use fo
 
 # Explain Request History
 
+## Access and approval
+
+Respect Read Only. A skill or host approval cannot expand library access. Use only authorized tools and stop on denial. Keep history review read-only. Route a requested status change to Admin Transactions and verify the exact request.
+
 Use the explicit authenticated history tools. The server decides identity, ownership, and role; never ask the user to paste a Membership ID, bearer value, OAuth code, or token.
 
 For a list of archived requests, use Member Archives or Admin Archives. Never search request history for a status named archived; archived selection is based on the stored `isArchived` Boolean.

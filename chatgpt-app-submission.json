@@ -671,12 +671,12 @@
     "create_admin_user": {
       "annotations": {
         "readOnlyHint": false,
-        "openWorldHint": false,
+        "openWorldHint": true,
         "destructiveHint": true
       },
       "justifications": {
         "read_only_justification": "Creates or submits role-authorized XRCVC Library state and therefore modifies records.",
-        "open_world_justification": "Changes only the protected XRCVC Library service under server-enforced authorization and does not publish to unrelated external systems.",
+        "open_world_justification": "Account instructions can be sent to an email address supplied by the operator.",
         "destructive_justification": "This creates a record and may send email or notifications that cannot be recalled."
       }
     },
@@ -732,12 +732,12 @@
       "annotations": {
         "readOnlyHint": false,
         "openWorldHint": false,
-        "destructiveHint": false
+        "destructiveHint": true
       },
       "justifications": {
         "read_only_justification": "Creates or submits role-authorized XRCVC Library state and therefore modifies records.",
         "open_world_justification": "Changes only the protected XRCVC Library service under server-enforced authorization and does not publish to unrelated external systems.",
-        "destructive_justification": "Creates new role-authorized state without deleting or overwriting an existing record."
+        "destructive_justification": "Creating a shared profile, including an optional profile during registration, can replace existing names on linked accounts."
       }
     },
     "get_admin_membership_id": {
@@ -792,12 +792,12 @@
       "annotations": {
         "readOnlyHint": false,
         "openWorldHint": false,
-        "destructiveHint": false
+        "destructiveHint": true
       },
       "justifications": {
         "read_only_justification": "Creates or submits role-authorized XRCVC Library state and therefore modifies records.",
         "open_world_justification": "Changes only the protected XRCVC Library service under server-enforced authorization and does not publish to unrelated external systems.",
-        "destructive_justification": "Creates new role-authorized state without deleting or overwriting an existing record."
+        "destructive_justification": "Creating a shared profile, including an optional profile during registration, can replace existing names on linked accounts."
       }
     },
     "delete_admin_membership_profile": {

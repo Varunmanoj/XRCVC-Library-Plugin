@@ -5,6 +5,10 @@ description: Retrieve and explain the public XRCVC Library Member and Owner's Ma
 
 # Explain XRCVC Library Documentation
 
+## Access and approval
+
+Respect Read Only. A skill or host approval cannot expand library access. Use only authorized tools and stop on denial. Use public guides for instructions. Explain that ChatGPT’s Allow read-only tools can ask before changes while XRCVC Read Only blocks them. Never perform a documented example on live records.
+
 Use the public documentation Markdown supplied by the API and MCP server. Explain the documented workflow faithfully, and separate instructions from a user's current account state.
 
 ## Documentation sources

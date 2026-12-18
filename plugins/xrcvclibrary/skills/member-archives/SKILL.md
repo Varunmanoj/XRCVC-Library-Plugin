@@ -5,6 +5,10 @@ description: List and count the signed-in person's archived XRCVC Library reques
 
 # Review My Archived Requests and Orders
 
+## Access and approval
+
+Respect Read Only. A skill or host approval cannot expand library access. Use only authorized tools and stop on denial. Read only the connected member’s archived records. An archive lookup is never approval to change a transaction.
+
 Use the dedicated authenticated XRCVC Library archive tools. The server derives the Membership ID from the connection and enforces self-scope; never ask for a Membership ID, bearer value, OAuth code, or token in chat.
 
 ## Archive selection contract

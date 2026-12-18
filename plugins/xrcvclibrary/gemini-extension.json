@@ -1,6 +1,6 @@
 {
   "name": "xrcvclibrary",
-  "version": "1.0.14",
+  "version": "1.0.15",
   "description": "XRCVC Library tools and skills for catalog, transactions, archives, and administration.",
   "mcpServers": {
     "xrcvc-library": {
