@@ -8,6 +8,13 @@ See the [ChatGPT directory and Meta Muse release guide](directory/README.md) for
 
 ## Connection permissions
 
+[Filter the permission matrix](verification/tool-permissions-1.0.15.html) or [download CSV](verification/tool-permissions-1.0.15.csv).
+
+XRCVC checks your role and access choice on each protected action. Your assistant decides when to ask for approval. ChatGPT’s **Allow read-only tools** can still ask about changes. XRCVC **Read Only** blocks them. Choose **Read and Write** only when needed. A skill can guide both a lookup and a change. Opening a skill grants no additional access.
+
+The [shared permission guide](https://mcp.library.xrcvc.org/connectors) covers ChatGPT, Claude, Codex, Gemini CLI, Meta Muse and matching website actions. It lists 83 reads, three routine personal edits and 44 sensitive writes. The library asks assistants to review the exact target, changes and notification effects before a sensitive write. Even a routine edit may replace a saved choice. Host risk ratings can differ.
+
+
 Choose Read only for lookups or allow changes within your role. Disconnect and reconnect to switch. The [connector guide](https://mcp.library.xrcvc.org/connectors) documents individual tools for all hosts, including Meta Muse.
 
 ## Catalog and order entry
@@ -26,13 +33,13 @@ The shared [Admin Catalog Management skill](plugins/xrcvclibrary/skills/admin-ca
 - Fifteen focused skills: `public-catalog`, `member-transactions`, `admin-transactions`, `member-archives`, `admin-archives`, `admin-member-directory`, `admin-catalog-management`, `xrcvc-settings-management`, `admin-maintenance`, `request-history`, `order-history`, `admin-reports`, `xrcvc-tasks-activity`, `xrcvc-library-introduction`, and `xrcvc-library-documentation`. Together they keep public research separate from role-authorized self-service, administrative CRUD, destructive maintenance, reporting, and lifecycle workflows.
 - Explicit XRCVC icon and brand-color metadata for each OpenAI/Codex skill.
 
-The plugin exposes the complete FastMCP 0.2.4 contract: 130 tools, including 47 mutations. Only Staff, Admins and Developers can read the Membership ID directory and the full administrative catalog. Members can review their own profile. Members may add or remove items in their own cart and create requests or orders only for themselves, but cannot mutate Membership ID records. Staff, Admin, and Developer may create and update operational records and act on behalf of members; Staff cannot delete. Admin and Developer may administer users, Membership IDs, catalog deletion, report defaults, and destructive operations, while Developer-only settings and maintenance retain their server-enforced boundary.
+The plugin exposes the complete FastMCP 0.2.5 contract: 130 tools, including 47 mutations. Only Staff, Admins and Developers can read the Membership ID directory and the full administrative catalog. Members can review their own profile. Members may add or remove items in their own cart and create requests or orders only for themselves, but cannot mutate Membership ID records. Staff, Admin, and Developer may create and update operational records and act on behalf of members; Staff cannot delete. Admin and Developer may administer users, Membership IDs, catalog deletion, report defaults, and destructive operations, while Developer-only settings and maintenance retain their server-enforced boundary.
 
 The introduction skill also explains the channel-independent ZeptoMail contract. API and MCP mutations retain the website workflows for standalone request creation, combined order submission, request/order status transitions, and documented account events; cart-only changes and Membership ID reservation/profile-only edits remain intentionally email-silent. It distinguishes an authoritative write from asynchronous provider acceptance and preserves the Developer Mode recipient override.
 
 Membership ID is the single protected API identity. OAuth resolves back to that Membership ID for every protected call, and multiple linked verified accounts use the highest role in `developer` > `admin` > `staff` > `member` order. The plugin never asks for the bearer credential in conversation.
 
-## Archive and Recycle Bin access in 1.0.14
+## Archive and Recycle Bin access in 1.0.15
 
 | What to ask for | Who can use it |
 | --- | --- |
@@ -42,9 +49,9 @@ Membership ID is the single protected API identity. OAuth resolves back to that 
 
 The connector enforces the same limits in ChatGPT, Claude, and Gemini CLI. The Recycle Bin is separate from the Archive. Existing restore and permanent-deletion tools still require confirmation of the selected entries.
 
-- **ChatGPT** — use the existing private plugin or upload the [1.0.14 personal plugin ZIP](release-archives/chatgpt/xrcvc-chatgpt-personal-update-1.0.14.zip). If the connected app still shows the old tool list, use **Refresh tools** and start a new chat.
-- **Claude** — use the existing XRCVC connector for live tools. Install the [1.0.14 Claude plugin ZIP](release-archives/claude/xrcvc-library-claude-1.0.14.zip) for the updated skills where local plugin upload is supported.
-- **Gemini CLI** — unpack the [1.0.14 Gemini extension ZIP](release-archives/gemini/xrcvc-library-gemini-1.0.14.zip) and run `gemini extensions install ./xrcvclibrary` from the containing folder. In Gemini CLI, run `/mcp auth xrcvc-library` if sign-in is needed. Use the XRCVC page for authorization. This is a Gemini CLI extension, not an add-on for the consumer Gemini web chat.
+- **ChatGPT** — use the existing private plugin or upload the [1.0.15 personal plugin ZIP](release-archives/chatgpt/xrcvc-chatgpt-personal-update-1.0.15.zip). If the connected app still shows the old tool list, use **Refresh tools** and start a new chat.
+- **Claude** — use the existing XRCVC connector for live tools. Install the [1.0.15 Claude plugin ZIP](release-archives/claude/xrcvc-library-claude-1.0.15.zip) for the updated skills where local plugin upload is supported.
+- **Gemini CLI** — unpack the [1.0.15 Gemini extension ZIP](release-archives/gemini/xrcvc-library-gemini-1.0.15.zip) and run `gemini extensions install ./xrcvclibrary` from the containing folder. In Gemini CLI, run `/mcp auth xrcvc-library` if sign-in is needed. Use the XRCVC page for authorization. This is a Gemini CLI extension, not an add-on for the consumer Gemini web chat.
 
 ## Authentication
 

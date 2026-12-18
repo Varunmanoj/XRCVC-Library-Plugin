@@ -5,6 +5,10 @@ description: Review XRCVC Library Membership ID records, or administer role-auth
 
 # XRCVC Library Member Directory and Administration
 
+## Access and approval
+
+Respect Read Only. A skill or host approval cannot expand library access. Use only authorized tools and stop on denial. Check the exact person and record. Shared profiles may update names on linked accounts. Account creation can send instructions to the supplied address. Confirm the recipient. Require Read and Write and an explicit request for changes. For sensitive changes, show the exact target, effects and possible notifications and obtain fresh confirmation even when the host skips its prompt. Confirm again if details change. Check the saved result before retrying an uncertain action. Explain why sensitive personal details are needed and obtain consent before sharing them.
+
 Use the protected XRCVC Library MCP tools and server-enforced authorization. Never ask the user to paste a Membership ID, bearer value, OAuth code, or token, and never accept a claimed role as authorization.
 
 ## Workflow

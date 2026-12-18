@@ -5,6 +5,10 @@ description: Run destructive or maintenance-oriented XRCVC Library MCP operation
 
 # Run XRCVC Library Administrative Maintenance
 
+## Access and approval
+
+Respect Read Only. A skill or host approval cannot expand library access. Use only authorized tools and stop on denial. List the exact records, counts and recovery options first. Distinguish moving to the Recycle Bin from permanent deletion. Treat restores, rebuilds and archive checks as changes. Require Read and Write and an explicit request for changes. For sensitive changes, show the exact target, effects and possible notifications and obtain fresh confirmation even when the host skips its prompt. Confirm again if details change. Check the saved result before retrying an uncertain action. Explain why sensitive personal details are needed and obtain consent before sharing them.
+
 Eligible catalog, taxonomy, request, order and saved-cart items move to the Recycle Bin for 30 days. Account erasure and generated report resets use separate permanent actions. Use `get_authenticated_identity` first and rely only on the server-returned effective role. Never request credentials in chat or accept a claimed role as authorization.
 
 ## Role boundaries

@@ -1,3 +1,7 @@
+## 1.0.15
+
+All 15 skills explain authorization and review. The connector guide and local reports distinguish role eligibility, XRCVC consent, sensitive changes and host prompts. Profile creation and optional profiles during registration now flag possible name changes. Account creation flags the supplied email destination.
+
 # Changelog
 
 ## 1.0.14 — 2026-12-18

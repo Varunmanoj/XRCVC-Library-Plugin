@@ -1,0 +1,131 @@
+MCP tool,WebMCP equivalent,Website,Library review,Access,Potentially destructive,Open world,Idempotent,Member read only,Member read and write,Staff read only,Staff read and write,Admin read only,Admin read and write,Developer read only,Developer read and write
+add_admin_cart_item,add_admin_cart_item_for_member,Admin,Sensitive write,Staff/Admin/Developer,Yes,No,No,No,No,No,Yes,No,Yes,No,Yes
+add_member_cart_item,add_member_cart_item,Member,Write,Authenticated self,Yes,No,No,No,Yes,No,Yes,No,Yes,No,Yes
+bulk_delete_admin_cart_items,bulk_delete_admin_cart_items,Admin,Sensitive write,Admin/Developer,Yes,No,No,No,No,No,No,No,Yes,No,Yes
+bulk_delete_admin_catalog,bulk_delete_admin_catalog,Admin,Sensitive write,Admin/Developer,Yes,No,No,No,No,No,No,No,Yes,No,Yes
+bulk_delete_admin_orders,bulk_delete_admin_orders,Admin,Sensitive write,Admin/Developer,Yes,No,No,No,No,No,No,No,Yes,No,Yes
+bulk_delete_admin_requests,bulk_delete_admin_requests,Admin,Sensitive write,Admin/Developer,Yes,No,No,No,No,No,No,No,Yes,No,Yes
+bulk_delete_admin_taxonomy,bulk_delete_admin_taxonomy,Admin,Sensitive write,Admin/Developer,Yes,No,No,No,No,No,No,No,Yes,No,Yes
+bulk_import_admin_catalog,bulk_import_admin_catalog,Admin,Sensitive write,Staff/Admin/Developer,Yes,No,No,No,No,No,Yes,No,Yes,No,Yes
+bulk_import_admin_membership_ids,bulk_import_admin_membership_ids,Admin,Sensitive write,Admin/Developer,Yes,No,No,No,No,No,No,No,Yes,No,Yes
+bulk_import_admin_taxonomy,bulk_import_admin_taxonomy,Admin,Sensitive write,Staff/Admin/Developer,Yes,No,No,No,No,No,Yes,No,Yes,No,Yes
+classify_admin_archives,classify_admin_archives,Admin,Sensitive write,Developer,Yes,No,No,No,No,No,No,No,No,No,Yes
+clear_admin_cart,clear_admin_cart,Admin,Sensitive write,Admin/Developer,Yes,No,No,No,No,No,No,No,Yes,No,Yes
+clear_member_cart,clear_member_cart,Member,Sensitive write,Authenticated self,Yes,No,No,No,Yes,No,Yes,No,Yes,No,Yes
+create_admin_catalog_item,create_admin_catalog_item,Admin,Sensitive write,Staff/Admin/Developer,No,No,No,No,No,No,Yes,No,Yes,No,Yes
+create_admin_membership_id,create_admin_membership_id,Admin,Sensitive write,Admin/Developer,Yes,No,No,No,No,No,No,No,Yes,No,Yes
+create_admin_membership_profile,create_admin_membership_profile,Admin,Sensitive write,Admin/Developer,Yes,No,No,No,No,No,No,No,Yes,No,Yes
+create_admin_order,checkout_admin_cart_for_member,Admin,Sensitive write,Staff/Admin/Developer,Yes,No,No,No,No,No,Yes,No,Yes,No,Yes
+create_admin_request,create_admin_request_for_member,Admin,Sensitive write,Staff/Admin/Developer,Yes,No,No,No,No,No,Yes,No,Yes,No,Yes
+create_admin_taxonomy_item,create_admin_taxonomy_item,Admin,Sensitive write,Staff/Admin/Developer,No,No,No,No,No,No,Yes,No,Yes,No,Yes
+create_admin_user,create_admin_user,Admin,Sensitive write,Admin/Developer,Yes,Yes,No,No,No,No,No,No,Yes,No,Yes
+create_member_order,checkout_member_cart,Member,Sensitive write,Authenticated self,Yes,No,No,No,Yes,No,Yes,No,Yes,No,Yes
+create_member_request,create_member_request,Member,Sensitive write,Authenticated self,Yes,No,No,No,Yes,No,Yes,No,Yes,No,Yes
+delete_admin_catalog_item,delete_admin_catalog_item,Admin,Sensitive write,Admin/Developer,Yes,No,No,No,No,No,No,No,Yes,No,Yes
+delete_admin_membership_id,delete_admin_membership_id,Admin,Sensitive write,Admin/Developer,Yes,No,No,No,No,No,No,No,Yes,No,Yes
+delete_admin_membership_profile,delete_admin_membership_profile,Admin,Sensitive write,Admin/Developer,Yes,No,No,No,No,No,No,No,Yes,No,Yes
+delete_admin_order,delete_admin_order,Admin,Sensitive write,Admin/Developer,Yes,No,No,No,No,No,No,No,Yes,No,Yes
+delete_admin_recycle_bin_items,delete_admin_recycle_bin_items,Admin,Sensitive write,Admin/Developer,Yes,No,No,No,No,No,No,No,Yes,No,Yes
+delete_admin_report_data,delete_admin_report_data,Admin,Sensitive write,Admin/Developer,Yes,No,No,No,No,No,No,No,Yes,No,Yes
+delete_admin_request,delete_admin_request,Admin,Sensitive write,Admin/Developer,Yes,No,No,No,No,No,No,No,Yes,No,Yes
+delete_admin_taxonomy_item,delete_admin_taxonomy_item,Admin,Sensitive write,Admin/Developer,Yes,No,No,No,No,No,No,No,Yes,No,Yes
+delete_admin_user,delete_admin_user,Admin,Sensitive write,Admin/Developer,Yes,No,No,No,No,No,No,No,Yes,No,Yes
+get_admin_archive_totals,get_admin_archive_totals,Admin,Read,Staff/Admin/Developer,No,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+get_admin_cart,get_admin_cart,Admin,Read,Staff/Admin/Developer,No,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+get_admin_catalog_item,get_admin_catalog_item,Admin,Read,Staff/Admin/Developer,No,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+get_admin_manual,get_admin_manual,Admin,Read,Public,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+get_admin_manual_section,get_admin_manual_section,Admin,Read,Public,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+get_admin_membership_id,get_admin_membership_id,Admin,Read,Staff/Admin/Developer,No,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+get_admin_order,get_admin_order,Admin,Read,Staff/Admin/Developer,No,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+get_admin_order_history,get_admin_order_history,Admin,Read,Staff/Admin/Developer,No,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+get_admin_profile,get_admin_profile,Admin,Read,Staff/Admin/Developer,No,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+get_admin_recycle_bin_totals,get_admin_recycle_bin_totals,Admin,Read,Admin/Developer,No,No,Yes,No,No,No,No,Yes,Yes,Yes,Yes
+get_admin_request,get_admin_request,Admin,Read,Staff/Admin/Developer,No,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+get_admin_request_history,get_admin_request_history,Admin,Read,Staff/Admin/Developer,No,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+get_admin_sitemap,get_admin_sitemap,Admin,Read,Public,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+get_api_output_as_markdown,get_api_output_as_markdown,Member and Admin,Read,"Authenticated, selected route rules",No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+get_authenticated_identity,get_authenticated_identity,Member,Read,Authenticated self,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+get_catalog_statistics,get_catalog_statistics,Member,Read,Public,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+get_combined_reports,get_admin_combined_reports,Admin,Read,Admin/Developer,No,No,Yes,No,No,No,No,Yes,Yes,Yes,Yes
+get_library_openapi_schema,get_library_openapi_schema,Member and Admin,Read,Public,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+get_llms_full_txt,get_llms_full_txt,Member and Admin,Read,Public,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+get_llms_txt,get_llms_txt,Member and Admin,Read,Public,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+get_member_archive_totals,get_member_archive_totals,Member,Read,Authenticated self,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+get_member_cart,get_member_cart,Member,Read,Authenticated self,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+get_member_catalog_item,get_member_catalog_item,Member,Read,Public,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+get_member_manual,get_member_manual,Member,Read,Public,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+get_member_manual_section,get_member_manual_section,Member,Read,Public,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+get_member_order,get_member_order,Member,Read,Authenticated self,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+get_member_order_history,get_member_order_history,Member,Read,Authenticated self,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+get_member_profile,get_member_profile,Member,Read,Authenticated self,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+get_member_recent_activity,get_member_recent_activity,Member,Read,Authenticated self,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+get_member_recent_activity_as_markdown,get_member_recent_activity_as_markdown,Member,Read,Authenticated self,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+get_member_request,get_member_request,Member,Read,Authenticated self,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+get_member_request_history,get_member_request_history,Member,Read,Authenticated self,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+get_member_sitemap,get_member_sitemap,Member,Read,Public,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+get_public_api_output_as_markdown,get_public_api_output_as_markdown,Member and Admin,Read,Public,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+get_report,get_admin_report,Admin,Read,Admin/Developer,No,No,Yes,No,No,No,No,Yes,Yes,Yes,Yes
+get_report_table,get_admin_report_table,Admin,Read,Admin/Developer,No,No,Yes,No,No,No,No,Yes,Yes,Yes,Yes
+get_taxonomy_item,get_taxonomy_item,Member and Admin,Read,Public,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+list_admin_archived_orders,list_admin_archived_orders,Admin,Read,Staff/Admin/Developer,No,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+list_admin_archived_orders_as_markdown,list_admin_archived_orders_as_markdown,Admin,Read,Staff/Admin/Developer,No,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+list_admin_archived_requests,list_admin_archived_requests,Admin,Read,Staff/Admin/Developer,No,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+list_admin_archived_requests_as_markdown,list_admin_archived_requests_as_markdown,Admin,Read,Staff/Admin/Developer,No,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+list_admin_books,list_admin_books,Admin,Read,Staff/Admin/Developer,No,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+list_admin_carts,list_admin_carts,Admin,Read,Staff/Admin/Developer,No,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+list_admin_catalog,list_admin_catalog,Admin,Read,Staff/Admin/Developer,No,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+list_admin_catalog_as_markdown,list_admin_catalog_as_markdown,Admin,Read,Staff/Admin/Developer,No,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+list_admin_manual_headings,list_admin_manual_headings,Admin,Read,Public,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+list_admin_manual_sections,list_admin_manual_sections,Admin,Read,Public,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+list_admin_membership_ids,list_admin_membership_ids,Admin,Read,Staff/Admin/Developer,No,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+list_admin_membership_ids_as_markdown,list_admin_membership_ids_as_markdown,Admin,Read,Staff/Admin/Developer,No,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+list_admin_orders,list_admin_orders,Admin,Read,Staff/Admin/Developer,No,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+list_admin_orders_as_markdown,list_admin_orders_as_markdown,Admin,Read,Staff/Admin/Developer,No,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+list_admin_profiles,list_admin_profiles,Admin,Read,Staff/Admin/Developer,No,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+list_admin_profiles_as_markdown,list_admin_profiles_as_markdown,Admin,Read,Staff/Admin/Developer,No,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+list_admin_recycle_bin,list_admin_recycle_bin,Admin,Read,Admin/Developer,No,No,Yes,No,No,No,No,Yes,Yes,Yes,Yes
+list_admin_requests,list_admin_requests,Admin,Read,Staff/Admin/Developer,No,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+list_admin_requests_as_markdown,list_admin_requests_as_markdown,Admin,Read,Staff/Admin/Developer,No,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+list_admin_tactile_diagrams,list_admin_tactile_diagrams,Admin,Read,Staff/Admin/Developer,No,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+list_admin_tasks,list_admin_tasks,Admin,Read,Staff/Admin/Developer,No,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+list_admin_tasks_as_markdown,list_admin_tasks_as_markdown,Admin,Read,Staff/Admin/Developer,No,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+list_admin_teaching_learning_aids,list_admin_teaching_learning_aids,Admin,Read,Staff/Admin/Developer,No,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+list_all_taxonomies,list_all_taxonomies,Member and Admin,Read,Public,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+list_library_api_endpoints,list_library_api_endpoints,Member and Admin,Read,Public,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+list_member_archived_orders,list_member_archived_orders,Member,Read,Authenticated self,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+list_member_archived_orders_as_markdown,list_member_archived_orders_as_markdown,Member,Read,Authenticated self,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+list_member_archived_requests,list_member_archived_requests,Member,Read,Authenticated self,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+list_member_archived_requests_as_markdown,list_member_archived_requests_as_markdown,Member,Read,Authenticated self,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+list_member_books,list_member_books,Member,Read,Public,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+list_member_catalog,list_member_catalog,Member,Read,Public,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+list_member_catalog_as_markdown,list_member_catalog_as_markdown,Member,Read,Public,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+list_member_manual_headings,list_member_manual_headings,Member,Read,Public,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+list_member_manual_sections,list_member_manual_sections,Member,Read,Public,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+list_member_orders,list_member_orders,Member,Read,Authenticated self,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+list_member_orders_as_markdown,list_member_orders_as_markdown,Member,Read,Authenticated self,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+list_member_requests,list_member_requests,Member,Read,Authenticated self,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+list_member_requests_as_markdown,list_member_requests_as_markdown,Member,Read,Authenticated self,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+list_member_tactile_diagrams,list_member_tactile_diagrams,Member,Read,Public,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+list_member_tasks,list_member_tasks,Member,Read,Authenticated self,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+list_member_tasks_as_markdown,list_member_tasks_as_markdown,Member,Read,Authenticated self,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+list_member_teaching_learning_aids,list_member_teaching_learning_aids,Member,Read,Public,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+list_reports,list_admin_reports,Admin,Read,Admin/Developer,No,No,Yes,No,No,No,No,Yes,Yes,Yes,Yes
+list_taxonomy_collection,list_taxonomy_collection,Member and Admin,Read,Public,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+list_taxonomy_family,list_taxonomy_family,Member and Admin,Read,Public,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+mcp_endpoint_mcp_get,mcp_endpoint_mcp_get,Member and Admin,Read,Public,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+rebuild_admin_report_data,rebuild_admin_report_data,Admin,Sensitive write,Developer,Yes,No,No,No,No,No,No,No,No,No,Yes
+remove_admin_cart_item,remove_admin_cart_item_for_member,Admin,Sensitive write,Admin/Developer,Yes,No,No,No,No,No,No,No,Yes,No,Yes
+remove_member_cart_item,remove_member_cart_item,Member,Write,Authenticated self,Yes,No,No,No,Yes,No,Yes,No,Yes,No,Yes
+restore_admin_recycle_bin_items,restore_admin_recycle_bin_items,Admin,Sensitive write,Admin/Developer,Yes,No,No,No,No,No,No,No,Yes,No,Yes
+update_accessibility_settings,update_accessibility_settings,Member and Admin,Write,Authenticated self,Yes,No,No,No,Yes,No,Yes,No,Yes,No,Yes
+update_admin_catalog_item,update_admin_catalog_item,Admin,Sensitive write,Staff/Admin/Developer,Yes,No,No,No,No,No,Yes,No,Yes,No,Yes
+update_admin_membership_id,update_admin_membership_id,Admin,Sensitive write,Admin/Developer,Yes,No,No,No,No,No,No,No,Yes,No,Yes
+update_admin_membership_profile,update_admin_membership_profile,Admin,Sensitive write,Admin/Developer,Yes,No,No,No,No,No,No,No,Yes,No,Yes
+update_admin_order,update_admin_order,Admin,Sensitive write,Staff/Admin/Developer,Yes,No,No,No,No,No,Yes,No,Yes,No,Yes
+update_admin_request,update_admin_request_status,Admin,Sensitive write,Staff/Admin/Developer,Yes,No,No,No,No,No,Yes,No,Yes,No,Yes
+update_admin_taxonomy_item,update_admin_taxonomy_item,Admin,Sensitive write,Staff/Admin/Developer,Yes,No,No,No,No,No,Yes,No,Yes,No,Yes
+update_admin_user,update_admin_user,Admin,Sensitive write,Admin/Developer,Yes,No,No,No,No,No,No,No,Yes,No,Yes
+update_ai_settings,update_ai_settings,Admin,Sensitive write,Developer,Yes,No,No,No,No,No,No,No,No,No,Yes
+update_developer_settings,update_developer_settings,Admin,Sensitive write,Developer,Yes,No,No,No,No,No,No,No,No,No,Yes
+update_member_profile,update_member_profile,Member,Sensitive write,Authenticated self,Yes,No,No,No,Yes,No,Yes,No,Yes,No,Yes
+update_report_defaults,update_report_defaults,Admin,Sensitive write,Admin/Developer,Yes,No,No,No,No,No,No,No,Yes,No,Yes

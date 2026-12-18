@@ -2,6 +2,10 @@
 
 Keep both submissions with XRCVC. No personal ChatGPT registration, publisher verification, commerce declaration or reviewer credential belongs in this public release. The existing package author identifies the source. Confirm the publisher in the organization's portal. Only the OpenAI listing targets India.
 
+## Permission review
+
+Use the current XRCVC connector guide and the matching tool inventory in the release. The library classifies actions for review. Each host independently evaluates risk and prompts. ChatGPT approval does not grant a role or change an XRCVC Read Only connection. In Muse, review sensitive writes each time and show affected records and notifications. Website equivalents use the current page and signed-in role. Check both connection modes for each role with isolated fixtures.
+
 ## Meta Muse
 
 Use [Muse Connector Platform](https://platform.muse.ai/) and [Meta's guidelines](https://platform.muse.ai/docs). Unpack the Muse review kit. Select Existing MCP. Copy the fields from listing.json and use the square PNG. The kit is a reference for the form, not a plugin installer. The hosted [connector guide](https://mcp.library.xrcvc.org/connectors) and its JSON download contain all input and output schemas and role requirements. Review all 130 tools, including sensitive writes. No desktop client or additional login is needed. Meta controls approval prompts and final classification. No private test or directory approval in Muse is claimed.
@@ -25,3 +29,7 @@ See REVIEW.md for the recording plan, sample data, and pending review decisions.
 The directory ZIP uses OpenAI's documented Agent Plugins format. The generic [MCP schema](https://agent-plugins.org/schemas/1.0.0/mcp.schema.json) accepts the source mcp.json but rejects additional server properties. [OpenAI's submission instructions](https://developers.openai.com/plugins/deploy/submission) require the com.openai authentication extension on the submitted server entry. Keep the extension in this ZIP. Check the underlying endpoint against the generic schema and check the OpenAI extension separately with the release tests. Final portal validation is pending. The public plugin does not carry the private registration.
 
 Use directory/listing.json as the editable source for prompts and scenarios. In the Muse kit the portal fields are in listing.json and the scenarios are in review-cases.json. The action classes in TOOLS.md are proposals for Meta review. Check the names, consent choices and effects using the live connector guide before submitting.
+
+## Generating the permission matrix
+
+Run the directory builder with both website checkouts alongside this plugin repository. The builder compares the live guide with public tool discovery, checks website equivalents and write hints, and produces HTML and CSV in verification. The Muse review kit includes the CSV. Keep personal update files separate from directory uploads.

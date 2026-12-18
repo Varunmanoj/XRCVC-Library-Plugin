@@ -5,6 +5,10 @@ description: Explore and explain publicly visible XRCVC Library catalog items, s
 
 # Explore the Public XRCVC Catalog
 
+## Access and approval
+
+Respect Read Only. A skill or host approval cannot expand library access. Use only authorized tools and stop on denial. Use public catalog lookups. Hand off a request or cart change to Member Transactions only when asked.
+
 Use the XRCVC Library MCP server as the source of truth. Only the member-safe catalog is public. Full administrative details require Staff, Admin or Developer access. Public taxonomy and catalog exports omit editor identities. For public catalog questions, do not ask the user to authenticate unless their question moves into a protected workflow.
 
 ## Information-view choice

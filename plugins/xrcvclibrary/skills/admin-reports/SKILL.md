@@ -5,6 +5,10 @@ description: Explain XRCVC Library reporting for Admin and Developer roles. Use 
 
 # Explain Admin and Developer Reports
 
+## Access and approval
+
+Respect Read Only. A skill or host approval cannot expand library access. Use only authorized tools and stop on denial. Read reports only for a verified Admin or Developer. Use Settings for preference changes and Maintenance for a rebuild or deletion.
+
 Reports are server-authorized for Admin and Developer roles only. Start with `/auth/me` through `get_api_output_as_markdown`; Staff and Member users must not be offered report paths.
 
 ## MCP output format

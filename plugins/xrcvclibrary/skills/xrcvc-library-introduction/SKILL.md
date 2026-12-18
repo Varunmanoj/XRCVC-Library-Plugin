@@ -5,6 +5,10 @@ description: Introduce XRCVC Library, its accessible-resource features, and the 
 
 # Introduce XRCVC Library
 
+## Access and approval
+
+Respect Read Only. A skill or host approval cannot expand library access. Use only authorized tools and stop on denial. Explain that Always ask, Allow read-only tools, Allow low-risk tools and Allow all tools govern ChatGPT prompts. ChatGPT evaluates risk. XRCVC Read Only blocks changes even when ChatGPT skips a prompt. Other assistants may prompt differently. Mention only actions available to the verified role.
+
 Give a clear, welcoming orientation to XRCVC Library, the accessible library service of Xavier's Resource Centre for the Visually Challenged at St. Xavier's College, Mumbai. Explain capabilities without implying that the user is signed in or entitled to protected data.
 
 ## Connection choices

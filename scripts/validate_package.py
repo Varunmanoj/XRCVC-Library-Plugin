@@ -131,15 +131,7 @@ MUTATION_TOOL_NAMES = {
     "bulk_delete_admin_requests", "bulk_delete_admin_orders", "bulk_delete_admin_cart_items",
     "delete_admin_report_data", "rebuild_admin_report_data", "classify_admin_archives",
 }
-DESTRUCTIVE_TOOL_NAMES = {
-    name
-    for name in MUTATION_TOOL_NAMES
-    if name.startswith(("restore_", "update_", "delete_", "remove_", "clear_", "bulk_", "rebuild_", "classify_"))
-} | {
-    "create_member_request", "create_admin_request", "create_admin_user",
-    "add_member_cart_item", "add_admin_cart_item",
-    "create_member_order", "create_admin_order",
-}
+DESTRUCTIVE_TOOL_NAMES = MUTATION_TOOL_NAMES - {"create_admin_catalog_item", "create_admin_taxonomy_item"}
 EXPECTED_CHATGPT_TOOLS |= MUTATION_TOOL_NAMES
 MCP_URL = "https://mcp.library.xrcvc.org/mcp/authorize"
 WEBSITE_URL = "https://library.xrcvc.org"
@@ -208,7 +200,7 @@ def validate() -> None:
     for tool_name, tool in submission_tools.items():
         expected_annotations = {
             "readOnlyHint": tool_name not in MUTATION_TOOL_NAMES,
-            "openWorldHint": False,
+            "openWorldHint": tool_name == "create_admin_user",
             "destructiveHint": tool_name in DESTRUCTIVE_TOOL_NAMES,
         }
         assert tool.get("annotations") == expected_annotations, f"{tool_name} ChatGPT annotations mismatch"
@@ -293,6 +285,8 @@ def validate() -> None:
     assert skill_dirs == EXPECTED_SKILLS, f"expected exactly fifteen skills, found {sorted(skill_dirs)}"
     for skill_name in sorted(EXPECTED_SKILLS):
         validate_skill(PLUGIN_ROOT / "skills" / skill_name)
+        text = (PLUGIN_ROOT / "skills" / skill_name / "SKILL.md").read_text()
+        assert "## Access and approval" in text and "Respect Read Only" in text, skill_name
 
     member_transactions = (PLUGIN_ROOT / "skills" / "member-transactions" / "SKILL.md").read_text(encoding="utf-8")
     admin_transactions = (PLUGIN_ROOT / "skills" / "admin-transactions" / "SKILL.md").read_text(encoding="utf-8")
