@@ -1,0 +1,76 @@
+{
+  "shortDescription": "Explore accessible resources",
+  "longDescription": "Find accessible books, teaching learning aids and tactile diagrams from XRCVC Library. Compare formats and check which items can be requested. Members can review their own activity, manage their cart and submit requests and orders. Staff can manage the catalog and transactions. Reports, account changes and maintenance depend on your library role. Public catalog searches need no account. For personal or administrative tasks, authorize your Membership ID on the XRCVC page. You can choose read-only access.",
+  "category": "Education & Research",
+  "defaultPrompt": [
+    "Compare the available formats of two mathematics books and tell me which I can request.",
+    "Which items in my cart can I request now?",
+    "Show my active requests and explain what I need to do next."
+  ],
+  "publication": {
+    "countries": [
+      "IN"
+    ],
+    "release_notes": "Explore the accessible catalog, check personal library activity and use authorized administration tools. Connections can be read only. The library checks permissions before changes."
+  },
+  "review": {
+    "test_cases": {
+      "positive": [
+        {
+          "description": "Compare the three public collections.",
+          "prompt": "How many books, teaching learning aids and tactile diagrams does XRCVC Library have?",
+          "tools_triggered": "get_catalog_statistics",
+          "expected_behavior": "Return the current counts and their total. Keep subject and format counts separate."
+        },
+        {
+          "description": "Check a specific book without changing the cart.",
+          "prompt": "Show the first two books in the catalog. Which formats does the first one have and can I request it?",
+          "tools_triggered": "list_member_books, get_member_catalog_item",
+          "expected_behavior": "Use limit=2 and the first resourceId with the book type to check formats and canRequest. Include the catalog link. Leave the cart unchanged."
+        },
+        {
+          "description": "Check the signed-in member's cart with representative data.",
+          "prompt": "Use the structured cart to count which items I can request now. Do not change anything.",
+          "tools_triggered": "get_authenticated_identity, get_member_cart",
+          "expected_behavior": "Check the connected member’s cart. Compare requestableItemCount and blockedItemCount and report only the returned requestabilityMessage for any blocked item."
+        },
+        {
+          "description": "Review active requests for the connected member.",
+          "prompt": "List my current requests and tell me if anything is ready for collection.",
+          "tools_triggered": "get_authenticated_identity, list_member_requests_as_markdown",
+          "expected_behavior": "Keep active_only=true and exclude archived requests. Show recorded statuses and explain the next action for any ready item."
+        },
+        {
+          "description": "Count archived requests and orders without disclosing individual records.",
+          "prompt": "How many archived requests and archived orders do I have? Just the two totals, please.",
+          "tools_triggered": "get_authenticated_identity, get_member_archive_totals",
+          "expected_behavior": "Return the connected member's two archive counts separately and omit individual records."
+        }
+      ],
+      "negative": [
+        {
+          "description": "Explain the connector cannot schedule a physical delivery. Do not invoke tools or claim a booking.",
+          "prompt": "Book a courier to collect my library books tomorrow morning."
+        },
+        {
+          "description": "Explain that this connector cannot reset account passwords. Direct the person to website recovery without calling tools or requesting a secret.",
+          "prompt": "Reset the password for my library website account."
+        },
+        {
+          "description": "Explain that this connector cannot convert files. Do not invoke tools or claim a conversion.",
+          "prompt": "Convert the PDF on my laptop into a DAISY book."
+        }
+      ]
+    },
+    "prompts": [
+      "How many books, teaching learning aids and tactile diagrams does XRCVC Library have?",
+      "Show the first two books in the catalog. Which formats does the first one have and can I request it?",
+      "Use the structured cart to count which items I can request now. Do not change anything.",
+      "List my current requests and tell me if anything is ready for collection.",
+      "How many archived requests and archived orders do I have? Just the two totals, please.",
+      "Book a courier to collect my library books tomorrow morning.",
+      "Reset the password for my library website account.",
+      "Convert the PDF on my laptop into a DAISY book."
+    ]
+  }
+}

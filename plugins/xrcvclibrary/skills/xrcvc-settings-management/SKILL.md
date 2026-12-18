@@ -5,6 +5,8 @@ description: Update the signed-in person’s XRCVC Library phone/disability deta
 
 # Manage XRCVC Library Settings
 
+Respect read-only connections. Before a consequential change, show the target, details and any email or notification effects. Obtain fresh approval for that action. If details change, ask again. For personal information such as disability details, explain why the information is needed and obtain consent before sharing it with the connected app. Never ask for account credentials in chat.
+
 Use `get_authenticated_identity` before any mutation. Membership ID remains the server's single identity source and is obtained from the authenticated connection; never ask the user to paste a Membership ID credential, bearer value, OAuth code, or token.
 
 ## Settings boundaries

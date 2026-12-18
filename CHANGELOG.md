@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.14 — 2026-12-18
+
+Prepared the Muse connector materials and separate public ChatGPT directory ZIP. Updated the skills for read-only access, administrative catalog and Membership ID permissions, server-generated passwords and protected account data. Added an offline release builder that compares the live inventory to the connector guide.
+
 ## 1.0.13 — 2026-12-08
 
 Added personal and administrative Archive totals and separate Recycle Bin entry and record totals. Updated the shared archive, maintenance, and introduction skills and added Gemini CLI packaging alongside ChatGPT/Codex and Claude.

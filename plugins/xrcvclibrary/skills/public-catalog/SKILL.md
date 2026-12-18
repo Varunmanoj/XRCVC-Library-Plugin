@@ -5,7 +5,7 @@ description: Explore and explain publicly visible XRCVC Library catalog items, s
 
 # Explore the Public XRCVC Catalog
 
-Use the XRCVC Library MCP server as the source of truth. This skill is public: do not ask the user to authenticate unless their question moves into a protected workflow.
+Use the XRCVC Library MCP server as the source of truth. Only the member-safe catalog is public. Full administrative details require Staff, Admin or Developer access. Public taxonomy and catalog exports omit editor identities. For public catalog questions, do not ask the user to authenticate unless their question moves into a protected workflow.
 
 ## Information-view choice
 

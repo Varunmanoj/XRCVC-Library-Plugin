@@ -1,0 +1,2 @@
+1ed8241a985d3419141d5727b3db185344268ab95c2a2537aef8013d55475d27  xrcvc-library-chatgpt-directory-1.0.14.zip
+8ac65328dab437ac4706f90b5eaf5c4866925c93a609ed8853abacc779cc2e3c  xrcvc-library-meta-muse-1.0.14.zip

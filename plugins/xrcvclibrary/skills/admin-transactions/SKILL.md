@@ -5,6 +5,8 @@ description: Review and manage role-authorized XRCVC Library requests, orders, a
 
 # Review and Manage Admin Requests, Orders, and Carts
 
+Respect read-only connections. Before a consequential change, show the target, details and any email or notification effects. Obtain fresh approval for that action. If details change, ask again. For personal information such as disability details, explain why the information is needed and obtain consent before sharing it with the connected app. Never ask for account credentials in chat.
+
 Use authenticated XRCVC Library MCP Markdown output and server-enforced access. This operational skill is available only when `/auth/me` reports Staff, Admin, or Developer; never infer that role from the user's wording.
 
 ## Required information-view choice

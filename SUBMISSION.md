@@ -1,42 +1,8 @@
-# OpenAI Marketplace Submission
+# XRCVC Library submission materials
 
-Use this checklist after the canonical MCP deployment and public policy routes are live.
+XRCVC Library is a service of Xavier's Resource Centre for the Visually Challenged at St. Xavier’s College, Mumbai.
 
-## Registration
-
-- Publisher: **Xavier's Resource Centre for the Visually Challenged**
-- Product: **XRCVC Library**
-- Product website: `https://library.xrcvc.org`
-- MCP server: `https://mcp.library.xrcvc.org/mcp/authorize`
-- MCP server URL type: **Universal**
-- ChatGPT authentication mode: **Mixed** (anonymous public catalog tools plus OAuth-protected account tools)
-- Privacy policy: `https://console.library.xrcvc.org/privacy-policy`
-- Terms of service: `https://console.library.xrcvc.org/terms-of-service`
-- Support: `https://console.library.xrcvc.org/plugin-support`
-- Compact icon: `plugins/xrcvclibrary/assets/xrcvc-library-icon.png`
-- Marketplace logo: `plugins/xrcvclibrary/assets/xrcvc-library-logo.png`
-- Submission import: `chatgpt-app-submission.json` (132 tools, ten positive tests, and five negative tests)
-
-The MCP server is registered in ChatGPT Developer Mode as **XRCVC Library**. Its real `plugin_asdk_app…` identifier is stored in `plugins/xrcvclibrary/.app.json` and referenced from `.codex-plugin/plugin.json`. Complete OAuth, rerun `python3 scripts/validate_package.py`, reinstall the local plugin, and pass the fresh-chat test matrix before submitting for review. The Marketplace submission itself continues to use the canonical MCP Server URL above.
-
-The distributable package carries these links in the locations supported by each format: OpenAI Terms in `interface.termsOfServiceURL`, OpenAI/Claude support documentation in `homepage`, and all four public listing links in the portable `org.xrcvc.library` extension. The OpenAI portal's separate **Support URL** field must use the Support value above.
-
-## Portal-only gates
-
-Confirm these in the OpenAI Platform before selecting **Submit for Review**:
-
-1. The submitting organization grants the submitter **Apps Management: Write**.
-2. The selected verified developer or business identity matches the publisher name, website, support contact, privacy policy, and terms above.
-3. The generated domain-verification token is served verbatim from `https://mcp.library.xrcvc.org/.well-known/openai-apps-challenge` while the portal checks it.
-4. A dedicated reviewer Membership ID can complete the OAuth tests without MFA, SMS, email confirmation, or private-network access. Do not place that credential in this repository.
-5. Country or region availability is intentionally selected and supported by the publisher, support process, and legal terms.
-6. The final protected member/admin requests, orders, and cart tests and the cross-conversation persistence matrix below pass with the registered mixed-auth app.
-
-The Marketplace product name is **XRCVC Library**. XRCVC is the established acronym for **Xavier's Resource Centre for the Visually Challenged**, an integral department of St. Xavier's College, Mumbai. Keep the publisher field aligned with the verified identity and public legal/support surfaces.
-
-## Current release notes
-
-XRCVC Library provides public accessible-catalog discovery plus OAuth-protected, role-authorized CRUD for catalog, taxonomy, user, Membership ID, cart, request, order, settings, import, and maintenance workflows. Public tools work without an account; protected tools use Membership ID as the single identity source and apply the highest active verified linked role. Every authenticated role can read the Membership ID reservation/shared-profile directory; Member results redact internal account fields and Members cannot mutate Membership ID records. Member transactions are self-scoped, Staff cannot delete, Admin/Developer own destructive administration, and Developer-only maintenance remains restricted. Reviewers should use the dedicated demo Membership IDs supplied privately in the portal.
+Use the [release guide](directory/README.md) for the public ChatGPT directory and Meta Muse. The examples below are additional internal checks. The legacy JSON is a test fixture. Do not upload it in place of a public plugin ZIP.
 
 ## Claude.ai cloud and Anthropic submission
 
@@ -59,7 +25,7 @@ For Anthropic community-marketplace review, submit from `https://claude.ai/admin
 4. As a Member, show my Member Tasks and summarize my complete Member Recent Activity window using the named MCP Markdown tools.
 5. As an Admin or Developer, review another member's requests, orders, and saved cart through the admin tools; show both labeled links and state each link's session/authorization requirement.
 6. Explain one of my request histories, including each updater, status, date, and ready-state collection location, without exposing Firebase UID fields.
-7. As a Member, list Membership ID reservations, inspect one selected shared profile, confirm internal sign-in/security/linked-login/Admin Console fields are absent, and do not modify any Membership ID record or access the user-account directory.
+7. As Staff, inspect a selected reservation without changing it. Verify that linked Developer accounts stay hidden. As a Member, verify that neither directory is available.
 8. Add a requestable catalog item to my own cart, show the resulting cart, and do not accept a different Membership ID.
 9. As Staff, create a request on behalf of a selected member. Name the full name and Membership ID while waiting, show the server-assigned number and saved link, verify the result, and refuse every delete operation. If the response is lost, check scoped records before another attempt.
 10. Review and update only my own phone/disability details through `update_member_profile`, preserve omitted fields and identity/roles, wait for the saved response and verify the returned contact details.

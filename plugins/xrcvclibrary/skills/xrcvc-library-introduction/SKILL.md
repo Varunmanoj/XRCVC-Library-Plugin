@@ -7,11 +7,15 @@ description: Introduce XRCVC Library, its accessible-resource features, and the 
 
 Give a clear, welcoming orientation to XRCVC Library, the accessible library service of Xavier's Resource Centre for the Visually Challenged at St. Xavier's College, Mumbai. Explain capabilities without implying that the user is signed in or entitled to protected data.
 
+## Connection choices
+
+Use the XRCVC authorization page for the Membership ID. Check the displayed name and highest active verified linked role. Read only permits lookups within that role. If the user explicitly needs changes, explain how to disconnect and reconnect with permission to make changes. Never bypass a denied action. Before sharing sensitive personal information, explain why it is needed and ask for consent. Confirm consequential actions every time, including changes that send email. If the target or details change, ask again.
+
 ## Source and boundaries
 
 - Use `get_llms_txt` for a concise current public catalog, taxonomy, and documentation index; use `get_llms_full_txt` only when a broad public collection explanation needs full detail.
 - Use `get_public_api_output_as_markdown` for public catalog statistics, taxonomy, member-manual, admin-manual, or MCP metadata paths when a current source is needed.
-- Explain that catalog research is public, while profiles, directories, carts, requests, orders, tasks, activity, and reports require an authenticated XRCVC connection and server-authorized role. Every authenticated role may read the Membership ID reservation/shared-profile directory, but the user-account directory remains internal.
+- Explain that catalog research is public, while profiles, directories, carts, requests, orders, tasks, activity, and reports require an authenticated XRCVC connection and server-authorized role. Both directories and the full administrative catalog require Staff, Admin or Developer access.
 - The plugin can use role-authorized MCP mutations as well as reads. Members can manage only their own cart and create requests or orders for themselves. Staff, Admin, and Developer can perform supported operational mutations on behalf of members; Staff cannot delete. Admin and Developer can manage users, Membership IDs, destructive operations, and report defaults, while Developer-only settings and maintenance retain their server-enforced boundary.
 
 ## Orientation response
@@ -20,7 +24,7 @@ For catalog editing, direct Staff, Admin, and Developer users to [Admin Catalog 
 
 1. Briefly introduce the accessible collection: Books, Teaching Learning Aids, and Tactile Diagrams, with catalog/taxonomy discovery.
 2. Describe the member workflow at a high level: explore resources, add or remove items in the self-scoped cart, create personal requests or submit the saved cart as an order, then follow orders, tasks, activity, and personal archives.
-3. Describe authorized operations separately: every authenticated user can view their own member profile and the read-only Membership ID reservation/shared-profile directory. Member directory results omit internal sign-in, security, linked-login, and Admin Console fields. Staff/Admin/Developer can additionally review the user-account directory and perform supported operational mutations for all-member carts, requests, and orders. Staff cannot delete. Admin/Developer can administer users, Membership IDs, catalog deletion, destructive maintenance, and report defaults; Developer-only settings and maintenance retain their boundary.
+3. Describe authorized operations separately: every authenticated user can view their own member profile. Staff/Admin/Developer can additionally review the user-account and Membership ID directories and perform supported operational mutations for all-member carts, requests, and orders. Staff cannot delete. Admin/Developer can administer users, Membership IDs, catalog deletion, destructive maintenance, and report defaults; Developer-only settings and maintenance retain their boundary.
 4. Offer the appropriate next action—public catalog exploration, documentation help, or authenticated personal/operational lookup—without assuming access.
 
 ## Post-login information-view choice

@@ -1,10 +1,10 @@
 interface:
   display_name: "XRCVC Membership Directory"
-  short_description: "Look up Membership IDs or administer accounts"
+  short_description: "Staff directory and authorized account changes"
   icon_small: "./assets/xrcvc-library-icon.png"
   icon_large: "./assets/xrcvc-library-logo.png"
   brand_color: "#E8601C"
-  default_prompt: "Use $admin-member-directory to look up authenticated Membership ID profiles or administer role-authorized XRCVC Library accounts."
+  default_prompt: "Use $admin-member-directory to look up Membership ID profiles as Staff, Admin or Developer or administer role-authorized XRCVC Library accounts."
 dependencies:
   tools:
     - type: "mcp"

@@ -5,6 +5,8 @@ description: Create, update, import, or delete XRCVC Library catalog and taxonom
 
 # Manage the Administrative Catalog and Taxonomies
 
+Respect read-only connections. Before a consequential change, show the target, details and any email or notification effects. Obtain fresh approval for that action. If details change, ask again. For personal information such as disability details, explain why the information is needed and obtain consent before sharing it with the connected app. Never ask for account credentials in chat.
+
 Use the authenticated XRCVC Library MCP tools and server-enforced role checks. Membership ID is the server's single identity source: resolve it through the existing OAuth connection and `get_authenticated_identity`; never ask the user to paste a bearer value, OAuth code, or token.
 
 ## Authorization

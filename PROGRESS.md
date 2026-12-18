@@ -1,3 +1,7 @@
+- **[2026-12-18] (Directory preparation, 1.0.14)**
+  - Synchronized the portable, Claude, Gemini CLI and Codex versions and updated skills, permissions and tool hints. Built a separate India-only ChatGPT public ZIP with 15 skills and no personal registration, and a Muse Existing MCP handoff with the icon, listing, cases and all 130 tools. Kept the personal update separate. No portal, repository or installed host plugin was updated.
+  - Compared 130 live tool definitions against the generated guide and regression contract. Tested public count, book list and detail reads and protected access challenges. See directory/REVIEW.md for deferred host checks and reviewer setup.
+
 - **[2026-12-08] (Archives and Recycle Bin, 1.0.13)**
   - Updated the shared archive, maintenance and introduction skills with dedicated totals and existing role restrictions. Prepared the ChatGPT, Claude and Gemini CLI archives and validated the common files and versions.
   - Saved and verified the existing private ChatGPT plugin at 1.0.13. Refreshed the connected app and confirmed all three new totals tools and the existing Archive and Recycle Bin reads in ChatGPT. The live 130-tool inventory matches the plugin declaration. Claude and Gemini CLI archives are ready for installation, with host reload unverified.

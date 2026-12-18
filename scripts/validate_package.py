@@ -136,6 +136,7 @@ DESTRUCTIVE_TOOL_NAMES = {
     for name in MUTATION_TOOL_NAMES
     if name.startswith(("restore_", "update_", "delete_", "remove_", "clear_", "bulk_", "rebuild_", "classify_"))
 } | {
+    "create_member_request", "create_admin_request", "create_admin_user",
     "add_member_cart_item", "add_admin_cart_item",
     "create_member_order", "create_admin_order",
 }

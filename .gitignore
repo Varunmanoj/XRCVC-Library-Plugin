@@ -7,3 +7,8 @@ release-archives/*
 release-archives/chatgpt/*
 !release-archives/chatgpt/*.zip
 plugins/xrcvclibrary/.app.json.local
+
+!release-archives/directory/
+release-archives/directory/*
+!release-archives/directory/*.zip
+!release-archives/directory/*.txt

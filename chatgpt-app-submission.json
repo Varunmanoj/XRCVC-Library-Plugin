@@ -672,12 +672,12 @@
       "annotations": {
         "readOnlyHint": false,
         "openWorldHint": false,
-        "destructiveHint": false
+        "destructiveHint": true
       },
       "justifications": {
         "read_only_justification": "Creates or submits role-authorized XRCVC Library state and therefore modifies records.",
         "open_world_justification": "Changes only the protected XRCVC Library service under server-enforced authorization and does not publish to unrelated external systems.",
-        "destructive_justification": "Creates new role-authorized state without deleting or overwriting an existing record."
+        "destructive_justification": "This creates a record and may send email or notifications that cannot be recalled."
       }
     },
     "get_admin_profile": {
@@ -924,12 +924,12 @@
       "annotations": {
         "readOnlyHint": false,
         "openWorldHint": false,
-        "destructiveHint": false
+        "destructiveHint": true
       },
       "justifications": {
         "read_only_justification": "Creates or submits role-authorized XRCVC Library state and therefore modifies records.",
         "open_world_justification": "Changes only the protected XRCVC Library service under server-enforced authorization and does not publish to unrelated external systems.",
-        "destructive_justification": "Creates new role-authorized state without deleting or overwriting an existing record."
+        "destructive_justification": "This creates a record and may send email or notifications that cannot be recalled."
       }
     },
     "list_admin_requests": {
@@ -948,12 +948,12 @@
       "annotations": {
         "readOnlyHint": false,
         "openWorldHint": false,
-        "destructiveHint": false
+        "destructiveHint": true
       },
       "justifications": {
         "read_only_justification": "Creates or submits role-authorized XRCVC Library state and therefore modifies records.",
         "open_world_justification": "Changes only the protected XRCVC Library service under server-enforced authorization and does not publish to unrelated external systems.",
-        "destructive_justification": "Creates new role-authorized state without deleting or overwriting an existing record."
+        "destructive_justification": "This creates a record and may send email or notifications that cannot be recalled."
       }
     },
     "get_admin_request": {
@@ -1611,11 +1611,11 @@
       "expected_output_url": null
     },
     {
-      "description": "Review the read-only Membership ID directory as a Member.",
-      "user_prompt": "As an authenticated Member, list the XRCVC Membership ID reservations and inspect one selected shared profile without changing it or opening the user-account directory.",
+      "description": "Review an authorized Membership ID as Staff.",
+      "user_prompt": "Show the selected membership reservation and its shared details without editing it.",
       "file_attachment_urls": null,
       "tools_triggered": "list_admin_membership_ids_as_markdown, get_admin_membership_id",
-      "expected_output": "Confirms the authenticated role, returns the Membership ID reservation/shared-profile directory, omits internal sign-in, account-security, linked-login, and Admin Console fields, and does not attempt a mutation or user-account-directory tool.",
+      "expected_output": "Staff see the selected reservation without linked Developer rows. Members cannot access this directory.",
       "expected_output_url": null
     },
     {
